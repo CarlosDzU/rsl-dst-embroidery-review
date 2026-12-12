@@ -234,3 +234,15 @@ TS=(("DST file" OR "DST files" OR Tajima OR embroider* OR knit* OR "G-code" OR "
 - El vocabulario de bordado (`DST`, `Tajima`, `machine embroidery`) es muy específico. En **IEEE CSDL** (corpus de computación) y en **ScienceDirect** es esperable obtener pocos resultados para PG–PD4. Si una consulta da 0 resultados, registrar el 0 en `Plantilla-Busqueda.csv` y no forzar la búsqueda con términos ajenos a la pregunta.
 - **ScienceDirect (ampliación):** con el núcleo anterior (frases exactas de bordado + eje de la pregunta, ambos en título/resumen/palabras clave) se obtenía 1 resultado por pregunta y 0 en PD3. Por eso se amplió: el campo TAK lleva solo el tema de bordado (`embroidery`/`embroidered` en lugar de frases compuestas) y el eje propio de cada pregunta pasa a `Find articles with these terms` (texto completo). Son consultas más sensibles que las de Scopus, y el cribado por título y resumen absorbe el ruido extra (p. ej., sensores y antenas bordados en *e-textiles*).
 - Registrar para cada `PX × BD`: fecha de ejecución, número de resultados y filtros aplicados.
+
+---
+
+## 5. Consolidación de resultados por pregunta
+
+- Script: `scripts/01_concatenar_bibtex.py` (ejecutar con `python3 scripts/01_concatenar_bibtex.py` desde la raíz).
+- Entrada: `bibtex/{scopus,wos,sciencedirect,ieee}/{PX}*.bib`. En IEEE CSDL se usa el `.bib` exportado. El CSV homónimo (`bibtex/ieee/{PX}*.csv`) solo sirve para verificar que el `.bib` corresponde a la misma búsqueda (el script avisa si coinciden menos del 80 % de los títulos). Si faltara el `.bib`, el CSV se convierte a BibTeX.
+- Salida: `bibtex/PG.bib`, `bibtex/PD1.bib` … `bibtex/PD5.bib`, una por pregunta, con todas las bases concatenadas y **sin deduplicar** (la deduplicación se hace en el cribado). Cada bloque va precedido de un comentario `% ===== Fuente: ... =====`.
+- Normalización mínima de claves de cita, para que ningún lector BibTeX descarte entradas:
+  - CSDL exporta algunas entradas sin clave (`@INPROCEEDINGS {,`); se les asigna `ieee_{archivo}_{posición}` (p. ej., `ieee_PD1_A_007`).
+  - Los espacios en las claves pasan a `_` (Scopus genera claves con espacios).
+  - Las claves repetidas reciben sufijo `_2`, `_3`…
