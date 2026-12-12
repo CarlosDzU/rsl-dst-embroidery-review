@@ -18,16 +18,20 @@ PD5 ¿Qué modelos conversacionales o de inteligencia artificial generativa se h
 
 ## 2. Bases de datos y reglas de sintaxis
 
-| BD | Acceso / modo de búsqueda | Reglas aplicadas | Exportación |
-|---|---|---|---|
-| **Scopus** | *Advanced document search* (`TITLE-ABS-KEY`) | Consultas ya ejecutadas; se conservan tal cual. | `scopus/PG.bib`, `scopus/PD1.bib` … `scopus/PD5.bib` (ya exportados) |
-| **Web of Science** | *Advanced Search*, campo `TS=` (título, resumen, *Author Keywords*, *Keywords Plus*) | Operadores en MAYÚSCULAS; comodines `*` **solo fuera de comillas** → los `"... *"` de Scopus se expanden a singular/plural explícitos. | BibTeX, registro completo con abstract → `export/p{x}-wos.bib` |
-| **ScienceDirect** | *Advanced Search* por campos | Máx. **8 conectores booleanos por campo**; **sin comodines** (lematiza plurales). Núcleo en `Title, abstract or author-specified keywords` (TAK); complemento en `Find articles with these terms`. Si no cabe, se divide en sub-búsquedas que se unen en la deduplicación. | BibTeX con abstract → `export/p{x}-sd.bib` |
-| **IEEE Computer Society Digital Library (CSDL)** | `https://www.computer.org/csdl/search/default` (*Basic Search*; no IEEE Xplore, no *Advanced Search* por filas) | Frases `"..."`, `AND`/`OR`/`NOT` en MAYÚSCULAS y paréntesis; **sin comodines** (stemming automático en palabras sueltas); frases con variantes explícitas. | BibTeX o CSV → `export/p{x}-ieee-results.csv` |
+| BD                                               | Acceso / modo de búsqueda                                                                                       | Reglas aplicadas                                                                                                                                                                                                                                                           | Exportación                                                          |
+| ------------------------------------------------ | --------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------- |
+| **Scopus**                                       | _Advanced document search_ (`TITLE-ABS-KEY`)                                                                    | Consultas ya ejecutadas; se conservan tal cual.                                                                                                                                                                                                                            | `bibtex/scopus/{PX}.bib` (ya exportados) |
+| **Web of Science**                               | _Advanced Search_, campo `TS=` (título, resumen, _Author Keywords_, _Keywords Plus_)                            | Operadores en MAYÚSCULAS; comodines `*` **solo fuera de comillas** → los `"... *"` de Scopus se expanden a singular/plural explícitos.                                                                                                                                     | BibTeX, registro completo con abstract → `bibtex/wos/{PX}.bib`       |
+| **ScienceDirect**                                | _Advanced Search_ por campos                                                                                    | Máx. **8 conectores booleanos por campo**; **sin comodines** (lematiza plurales). Núcleo en `Title, abstract or author-specified keywords` (TAK); complemento en `Find articles with these terms`. Si no cabe, se divide en sub-búsquedas que se unen en la deduplicación. | BibTeX con abstract → `bibtex/sciencedirect/{PX}.bib`                           |
+| **IEEE Computer Society Digital Library (CSDL)** | `https://www.computer.org/csdl/search/default` (_Basic Search_; no IEEE Xplore, no _Advanced Search_ por filas) | Frases `"..."`, `AND`/`OR`/`NOT` en MAYÚSCULAS y paréntesis; **sin comodines** (stemming automático en palabras sueltas); frases con variantes explícitas.                                                                                                                 | BibTeX → `bibtex/ieee/{PX}.bib`                        |
 
-Convención de archivos: `p0` = PG, `p1`–`p5` = PD1–PD5.
+Convención de archivos: `bibtex/<bd>/{PX}.bib`, con `{PX}` = `PG`, `PD1` … `PD5` y `<bd>` = `scopus`, `wos`, `sciencedirect` o `ieee`. Las sub-búsquedas llevan sufijo en mayúscula: `PD5-A`, `PD5-B`, `PD5-C`.
 
 **Equivalencia de filtros entre bases:** se replican los filtros que tiene cada consulta de Scopus. PG y PD1–PD4 no tienen filtros en la cadena registrada; PD5 está limitada a 2021–2026, artículos y revisiones, y a las áreas Ingeniería y Ciencias de la Computación.
+
+**Excepción — ScienceDirect (filtros realmente aplicados):** todas las consultas (PG–PD5) se ejecutaron con Year(s) `2023-2027` y solo `Open access`. En PD5 se añadieron además *Article type* = `Research articles`, `Review articles` y *Subject areas* = `Engineering`, `Computer Science`. Estos filtros difieren de los de Scopus (sin límite de años en PG–PD4; 2021–2026 en PD5; sin filtro de acceso abierto). Se documenta como desviación del protocolo.
+
+**Web of Science:** todas las consultas (PG–PD5) se ejecutaron con el filtro *Open Access*, que no se aplicó en Scopus.
 
 ---
 
@@ -35,153 +39,198 @@ Convención de archivos: `p0` = PG, `p1`–`p5` = PD1–PD5.
 
 ### PG — Impacto en calidad y eficiencia
 
-**Scopus (ejecutada; resultados en `scopus/PG.bib`)**
+**Scopus (ejecutada; resultados en `bibtex/scopus/PG.bib`)**
+
 ```
 TITLE-ABS-KEY ( ( textile* OR embroidery OR garment ) AND ( "DST file*" OR "Tajima" OR "embroidery digitiz*" OR "stitch generation" OR "CAD/CAM" ) AND ( metric* OR efficiency OR quality OR optimiz* OR performance ) )
 ```
 
 **Web of Science**
+
 ```
 TS=((textile* OR embroidery OR garment) AND ("DST file" OR "DST files" OR Tajima OR "embroidery digitizing" OR "embroidery digitization" OR "stitch generation" OR "CAD/CAM") AND (metric* OR efficiency OR quality OR optimiz* OR performance))
 ```
 
+- **Filtro aplicado (ejecutada):** *Open Access* (panel de resultados).
+
 **ScienceDirect**
-- Title, abstract or author-specified keywords (8 conectores):
-  `("DST file" OR Tajima OR "embroidery digitizing" OR "embroidery digitization" OR "stitch generation" OR "CAD CAM") AND (quality OR efficiency OR performance)`
-- Find articles with these terms (2 conectores):
-  `textile OR embroidery OR garment`
-- Nota: por el límite de 8 conectores se omiten `metric` y `optimization`; `quality`, `efficiency` y `performance` cubren el eje de resultados.
+
+- Title, abstract or author-specified keywords (6 conectores; solo el tema de bordado):
+  `embroidery OR embroidered OR "DST file" OR Tajima OR "stitch generation" OR "stitch pattern" OR "stitch path"`
+- Find articles with these terms (7 conectores):
+  `(textile OR garment OR apparel) AND (quality OR efficiency OR performance OR optimization OR metric)`
+- Nota: `"CAD CAM"` no va en el núcleo porque, sin bordado, trae ruido de odontología y manufactura general.
+- **Filtros aplicados (ejecutada):** Year(s) `2023-2027`; *Access type* = `Open access`.
 
 **IEEE CSDL**
+
 ```
 (textile OR embroidery OR garment) AND ("DST file" OR "DST files" OR Tajima OR "embroidery digitizing" OR "embroidery digitization" OR "stitch generation" OR "CAD/CAM") AND (metric OR efficiency OR quality OR optimization OR performance)
 ```
 
 ### PD1 — Herramientas de software, algoritmos y hardware
 
-**Scopus (ejecutada; resultados en `scopus/PD1.bib`)**
+**Scopus (ejecutada; resultados en `bibtex/scopus/PD1.bib`)**
+
 ```
 TITLE-ABS-KEY ( ( "DST file*" OR "Tajima" OR "computerized embroidery" OR "stitch generation" ) AND ( software OR algorithm* OR hardware OR "deep learning" OR "conversational model*" OR "artificial intelligence" OR CAD ) AND ( generat* OR optimiz* OR automat* OR digitiz* ) )
 ```
 
 **Web of Science**
+
 ```
 TS=(("DST file" OR "DST files" OR Tajima OR "computerized embroidery" OR "stitch generation") AND (software OR algorithm* OR hardware OR "deep learning" OR "conversational model" OR "conversational models" OR "artificial intelligence" OR CAD) AND (generat* OR optimiz* OR automat* OR digitiz*))
 ```
 
+- **Filtro aplicado (ejecutada):** *Open Access* (panel de resultados).
+
 **ScienceDirect**
-- Title, abstract or author-specified keywords (8 conectores):
-  `("DST file" OR Tajima OR "computerized embroidery" OR "stitch generation") AND (software OR algorithm OR hardware OR "deep learning" OR "artificial intelligence")`
-- Find articles with these terms (3 conectores):
-  `generation OR optimization OR automation OR digitizing`
-- Nota: por el límite de conectores se omiten `CAD` y `"conversational model"`.
+
+- Title, abstract or author-specified keywords (6 conectores; solo el tema de bordado):
+  `embroidery OR embroidered OR "DST file" OR Tajima OR "stitch generation" OR "stitch pattern" OR "stitch path"`
+- Find articles with these terms (8 conectores):
+  `(software OR algorithm OR hardware OR "deep learning" OR "artificial intelligence" OR CAD) AND (generation OR optimization OR automation)`
+- Nota: `"conversational model"` queda fuera por el límite de conectores; lo cubre PD5.
+- **Filtros aplicados (ejecutada):** Year(s) `2023-2027`; *Access type* = `Open access`.
 
 **IEEE CSDL**
+
 ```
 ("DST file" OR "DST files" OR Tajima OR "computerized embroidery" OR "stitch generation") AND (software OR algorithm OR hardware OR "deep learning" OR "conversational model" OR "conversational models" OR "artificial intelligence" OR CAD) AND (generation OR optimization OR automation OR digitizing OR digitization)
 ```
 
 ### PD2 — KPIs y métricas de calidad
 
-**Scopus (ejecutada; resultados en `scopus/PD2.bib`)**
+**Scopus (ejecutada; resultados en `bibtex/scopus/PD2.bib`)**
+
 ```
 TITLE-ABS-KEY ( ( "DST file*" OR "Tajima" OR "computerized embroidery" OR "machine embroidery" ) AND ( metric* OR KPI* OR "performance indicator*" OR evaluat* OR assessment ) AND ( precision OR accuracy OR efficiency OR "stitch quality" OR "thread break*" ) )
 ```
 
 **Web of Science**
+
 ```
 TS=(("DST file" OR "DST files" OR Tajima OR "computerized embroidery" OR "machine embroidery") AND (metric* OR KPI* OR "performance indicator" OR "performance indicators" OR evaluat* OR assessment) AND (precision OR accuracy OR efficiency OR "stitch quality" OR "thread break" OR "thread breaks" OR "thread breakage"))
 ```
 
+- **Filtro aplicado (ejecutada):** *Open Access* (panel de resultados).
+
 **ScienceDirect**
-- Title, abstract or author-specified keywords (8 conectores):
-  `("DST file" OR Tajima OR "computerized embroidery" OR "machine embroidery") AND (precision OR accuracy OR efficiency OR "stitch quality" OR "thread breakage")`
-- Find articles with these terms (4 conectores):
-  `metric OR KPI OR "performance indicator" OR evaluation OR assessment`
+
+- Title, abstract or author-specified keywords (6 conectores; solo el tema de bordado):
+  `embroidery OR embroidered OR "DST file" OR Tajima OR "stitch generation" OR "stitch pattern" OR "stitch path"`
+- Find articles with these terms (8 conectores):
+  `(metric OR KPI OR evaluation OR assessment) AND (precision OR accuracy OR efficiency OR "stitch quality" OR "thread breakage")`
+- Nota: `"performance indicator"` queda fuera por el límite de conectores (`KPI` lo cubre).
+- **Filtros aplicados (ejecutada):** Year(s) `2023-2027`; *Access type* = `Open access`.
 
 **IEEE CSDL**
+
 ```
 ("DST file" OR "DST files" OR Tajima OR "computerized embroidery" OR "machine embroidery") AND (metric OR KPI OR "performance indicator" OR "performance indicators" OR evaluation OR assessment) AND (precision OR accuracy OR efficiency OR "stitch quality" OR "thread break" OR "thread breakage")
 ```
 
 ### PD3 — Contextos de implementación y resultados
 
-**Scopus (ejecutada; resultados en `scopus/PD3.bib`)**
+**Scopus (ejecutada; resultados en `bibtex/scopus/PD3.bib`)**
+
 ```
 TITLE-ABS-KEY ( ( "computerized embroidery" OR "machine embroidery" OR "DST file*" OR "Tajima" ) AND ( "mass production" OR "on-demand" OR customiz* OR personaliz* OR "haute couture" OR bespoke OR "fast fashion" ) AND ( implement* OR result* OR outcome* OR application* OR impact OR "case study" ) )
 ```
 
 **Web of Science**
+
 ```
 TS=(("computerized embroidery" OR "machine embroidery" OR "DST file" OR "DST files" OR Tajima) AND ("mass production" OR "on-demand" OR customiz* OR personaliz* OR "haute couture" OR bespoke OR "fast fashion") AND (implement* OR result* OR outcome* OR application* OR impact OR "case study"))
 ```
 
+- **Filtro aplicado (ejecutada):** *Open Access* (panel de resultados).
+
 **ScienceDirect**
-- Title, abstract or author-specified keywords (8 conectores):
-  `("computerized embroidery" OR "machine embroidery" OR "DST file" OR Tajima) AND ("mass production" OR "on-demand" OR customization OR personalization OR "haute couture")`
-- Find articles with these terms (5 conectores):
-  `implementation OR results OR outcome OR application OR impact OR "case study"`
-- Nota: se priorizan los tres contextos que nombra la pregunta; se omiten `bespoke` y `"fast fashion"`.
+
+- Title, abstract or author-specified keywords (6 conectores; solo el tema de bordado):
+  `embroidery OR embroidered OR "DST file" OR Tajima OR "stitch generation" OR "stitch pattern" OR "stitch path"`
+- Find articles with these terms (7 conectores):
+  `"mass production" OR "mass customization" OR "on-demand" OR customization OR personalization OR "haute couture" OR bespoke OR "fast fashion"`
+- Nota: se omite el eje de resultados (`implementation`, `results`, `impact`…): en texto completo casi todos los artículos lo cumplen y solo ocupaba conectores. Se recuperan `bespoke` y `"fast fashion"`.
+- **Filtros aplicados (ejecutada):** Year(s) `2023-2027`; *Access type* = `Open access`.
 
 **IEEE CSDL**
+
 ```
 ("computerized embroidery" OR "machine embroidery" OR "DST file" OR "DST files" OR Tajima) AND ("mass production" OR "on-demand" OR customization OR personalization OR "haute couture" OR bespoke OR "fast fashion") AND (implementation OR result OR outcome OR application OR impact OR "case study")
 ```
 
 ### PD4 — Limitaciones de integración e interoperabilidad
 
-**Scopus (ejecutada; resultados en `scopus/PD4.bib`)**
+**Scopus (ejecutada; resultados en `bibtex/scopus/PD4.bib`)**
+
 ```
 TITLE-ABS-KEY ( ( "computerized embroidery" OR "machine embroidery" OR "DST file*" OR "Tajima" ) AND ( interoperab* OR compatib* OR integrat* OR limit* OR barrier* OR challenge* OR bottleneck* ) AND ( machin* OR hardware OR "legacy system*" OR "legacy machin*" ) )
 ```
 
 **Web of Science**
+
 ```
 TS=(("computerized embroidery" OR "machine embroidery" OR "DST file" OR "DST files" OR Tajima) AND (interoperab* OR compatib* OR integrat* OR limit* OR barrier* OR challenge* OR bottleneck*) AND (machin* OR hardware OR "legacy system" OR "legacy systems" OR "legacy machine" OR "legacy machines" OR "legacy machinery"))
 ```
 
+- **Filtro aplicado (ejecutada):** *Open Access* (panel de resultados).
+
 **ScienceDirect**
-- Title, abstract or author-specified keywords (8 conectores):
-  `("computerized embroidery" OR "machine embroidery" OR "DST file" OR Tajima) AND (interoperability OR compatibility OR integration OR limitation)`
-- Find articles with these terms (5 conectores):
-  `machine OR hardware OR "legacy system" OR "legacy machine" OR barrier OR bottleneck`
-- Nota: en TAK caben 4 términos de limitación; `barrier` y `bottleneck` pasan al campo de texto completo junto al eje de maquinaria. Esto amplía un poco la lógica de Scopus; queda registrado como desviación.
+
+- Title, abstract or author-specified keywords (6 conectores; solo el tema de bordado):
+  `embroidery OR embroidered OR "DST file" OR Tajima OR "stitch generation" OR "stitch pattern" OR "stitch path"`
+- Find articles with these terms (7 conectores):
+  `interoperability OR compatibility OR integration OR limitation OR barrier OR challenge OR bottleneck OR "file format"`
+- Nota: se omite el eje de maquinaria (`machine`, `hardware`, `legacy`…) porque cualquier artículo de bordado por máquina lo cumple. Se añade `"file format"`, que apunta a la interoperabilidad del formato DST.
+- **Filtros aplicados (ejecutada):** Year(s) `2023-2027`; *Access type* = `Open access`.
 
 **IEEE CSDL**
+
 ```
 ("computerized embroidery" OR "machine embroidery" OR "DST file" OR "DST files" OR Tajima) AND (interoperability OR compatibility OR integration OR limitation OR barrier OR challenge OR bottleneck) AND (machine OR machinery OR hardware OR "legacy system" OR "legacy systems" OR "legacy machine" OR "legacy machines")
 ```
 
 ### PD5 — IA generativa / modelos conversacionales para instrucciones de máquina
 
-**Scopus (ejecutada; resultados en `scopus/PD5.bib`)**
+**Scopus (ejecutada; resultados en `bibtex/scopus/PD5.bib`)**
+
 ```
 TITLE-ABS-KEY ( ( "DST file*" OR tajima OR embroider* OR knit* OR "G-code" OR "CNC machin*" OR "computer numerical control" OR "CAD model*" OR "parametric CAD" OR "text-to-CAD" OR "machine instruction*" OR "machine code" ) AND ( "large language model*" OR llm OR llms OR "generative AI" OR "generative artificial intelligence" OR "conversational agent*" OR "conversational model*" OR chatgpt OR gpt* ) AND ( generat* OR translat* OR convert* OR synthes* ) ) AND PUBYEAR > 2020 AND PUBYEAR < 2027 AND ( LIMIT-TO ( DOCTYPE , "ar" ) OR LIMIT-TO ( DOCTYPE , "re" ) ) AND ( LIMIT-TO ( SUBJAREA , "ENGI" ) OR LIMIT-TO ( SUBJAREA , "COMP" ) )
 ```
 
 **Web of Science**
+
 ```
 TS=(("DST file" OR "DST files" OR Tajima OR embroider* OR knit* OR "G-code" OR "CNC machine" OR "CNC machines" OR "CNC machining" OR "computer numerical control" OR "CAD model" OR "CAD models" OR "parametric CAD" OR "text-to-CAD" OR "machine instruction" OR "machine instructions" OR "machine code") AND ("large language model" OR "large language models" OR LLM OR LLMs OR "generative AI" OR "generative artificial intelligence" OR "conversational agent" OR "conversational agents" OR "conversational model" OR "conversational models" OR ChatGPT OR GPT*) AND (generat* OR translat* OR convert* OR synthes*)) AND PY=(2021-2026) AND DT=(Article OR Review)
 ```
-- Filtro adicional en la UI: *Research Areas* = `Engineering` y `Computer Science` (equivalente a `SUBJAREA ENGI/COMP`).
 
-**ScienceDirect** (la consulta no cabe en 8 conectores; se divide en 3 sub-búsquedas que comparten el campo de texto completo y los filtros, y se unen en la deduplicación)
+- **Filtro aplicado (ejecutada):** *Open Access* (panel de resultados).
+
+- Filtro adicional en la UI: _Research Areas_ = `Engineering` y `Computer Science` (equivalente a `SUBJAREA ENGI/COMP`).
+
+**ScienceDirect** (ejecutada en 3 sub-búsquedas, porque la consulta no cabe en 8 conectores; comparten el campo de texto completo y los filtros, y se unen en la deduplicación)
+
 - **PD5-a**, TAK (8 conectores): `("large language model" OR LLM OR "generative AI" OR ChatGPT OR GPT) AND (embroidery OR knitting OR "DST file" OR Tajima)`
 - **PD5-b**, TAK (8 conectores): `("large language model" OR LLM OR "generative AI" OR ChatGPT OR GPT) AND ("G-code" OR CNC OR "CAD model" OR "text-to-CAD")`
 - **PD5-c**, TAK (8 conectores): `("conversational agent" OR "conversational model" OR "generative artificial intelligence" OR "large language model" OR LLM) AND ("machine code" OR "machine instruction" OR "parametric CAD" OR "computer numerical control")`
 - Find articles with these terms (3 conectores, igual en a/b/c): `generation OR translation OR conversion OR synthesis`
-- Year(s): `2021-2026`; Article type: `Research articles`, `Review articles`; Subject areas: `Engineering`, `Computer Science`.
-- Exportar como `export/p5-sd-a.bib`, `export/p5-sd-b.bib`, `export/p5-sd-c.bib`.
+- **Filtros aplicados (ejecutada):** Year(s) `2023-2027`; *Access type* = `Open access`; *Article type* = `Research articles`, `Review articles`; *Subject areas* = `Engineering`, `Computer Science`.
+- Exportado como `bibtex/sciencedirect/PD5-A.bib`, `PD5-B.bib`, `PD5-C.bib`.
 
 **IEEE CSDL**
+
 ```
 ("DST file" OR "DST files" OR Tajima OR embroidery OR knitting OR "G-code" OR "CNC machine" OR "CNC machining" OR "computer numerical control" OR "CAD model" OR "parametric CAD" OR "text-to-CAD" OR "machine instruction" OR "machine instructions" OR "machine code") AND ("large language model" OR "large language models" OR LLM OR LLMs OR "generative AI" OR "generative artificial intelligence" OR "conversational agent" OR "conversational model" OR ChatGPT OR GPT) AND (generation OR translation OR conversion OR synthesis)
 ```
-- Filtros laterales: *Publication Year* 2021–2026; *Content Type* = `Journals` (equivalente a artículos/revisiones).
+
+- Filtros laterales: _Publication Year_ 2021–2026; _Content Type_ = `Journals` (equivalente a artículos/revisiones).
 
 ---
 
 ## 4. Calibración
 
 - El vocabulario de bordado (`DST`, `Tajima`, `machine embroidery`) es muy específico. En **IEEE CSDL** (corpus de computación) y en **ScienceDirect** es esperable obtener pocos resultados para PG–PD4. Si una consulta da 0 resultados, registrar el 0 en `Plantilla-Busqueda.csv` y no forzar la búsqueda con términos ajenos a la pregunta.
+- **ScienceDirect (ampliación):** con el núcleo anterior (frases exactas de bordado + eje de la pregunta, ambos en título/resumen/palabras clave) se obtenía 1 resultado por pregunta y 0 en PD3. Por eso se amplió: el campo TAK lleva solo el tema de bordado (`embroidery`/`embroidered` en lugar de frases compuestas) y el eje propio de cada pregunta pasa a `Find articles with these terms` (texto completo). Son consultas más sensibles que las de Scopus, y el cribado por título y resumen absorbe el ruido extra (p. ej., sensores y antenas bordados en *e-textiles*).
 - Registrar para cada `PX × BD`: fecha de ejecución, número de resultados y filtros aplicados.
