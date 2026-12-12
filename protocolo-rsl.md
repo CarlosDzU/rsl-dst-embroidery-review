@@ -301,3 +301,22 @@ TS=(("DST file" OR "DST files" OR Tajima OR embroider* OR knit* OR "G-code" OR "
 - Salidas: `Plantilla-BD.csv` deduplicado y renumerado; `cribado/Plantilla-BD_antes_dedup.csv` (copia original, que no se sobrescribe si ya existe); `cribado/duplicados_auditoria.csv` (cada registro eliminado, con el conservado, el criterio y la comparación de columnas llenas; los N° se refieren a la copia original).
 - Resultado: 1436 registros → 645 duplicados eliminados (620 por DOI, 25 por título + año) → **791 registros únicos**.
 - Para regenerar desde cero: borrar `cribado/Plantilla-BD_antes_dedup.csv`, ejecutar `02_bib_a_plantilla_bd.py --forzar` y luego este script.
+
+---
+
+## 9. Preparación de lotes para cribado por título
+
+- Script: `scripts/05_preparar_lotes_titulo.py` (ejecutar con `python3 scripts/05_preparar_lotes_titulo.py` desde la raíz, después de `04_deduplicar_plantilla_bd.py`).
+- Entrada: `Plantilla-BD.csv` (791 registros únicos). No modifica `Plantilla-BD.csv`.
+- Columnas exportadas a cada lote: `N°`, `Título original`, `Revista`, `Año de la publicación` y `Pregunta (origen)` (**sin resúmenes**, para evitar sesgos en la fase de título).
+- Salidas: `cribado/lotes_entrada/lote_01.csv` … `lote_27.csv` (lotes contiguos de 30 registros: 26 lotes de 30 y 1 lote final de 11) y creación del directorio `cribado/lotes_salida/` para las decisiones de los evaluadores.
+
+---
+
+## 10. Consolidación y validación del cribado por título
+
+- Script: `scripts/06_consolidar_cribado_titulo.py` (ejecutar con `python3 scripts/06_consolidar_cribado_titulo.py` desde la raíz, una vez completados todos los archivos en `cribado/lotes_salida/`).
+- Entradas: `cribado/lotes_entrada/lote_XX.csv` y `cribado/lotes_salida/lote_XX.csv` (columnas requeridas: `N°`, `Título original`, `Decisión`, `Justificación`).
+- Validaciones automáticas por lote: existencia de archivo de salida, correspondencia exacta 1:1 de `N°` entre entrada y salida (sin faltantes, extras ni duplicados), valores permitidos en `Decisión` (`INCLUIR`, `EXCLUIR` o `DUDA`) y justificación no vacía (con aviso si excede 15 palabras). Si falla algún lote, aborta sin sobreescribir el consolidado.
+- Salida: `cribado/cribado_titulo.csv` (791 registros ordenados por `N°` con metadatos de entrada, `Lote`, `Decisión` y `Justificación`).
+- Resultado (27/27 lotes válidos): **65 `INCLUIR`** (8,2 %), **128 `DUDA`** (16,2 %) y **598 `EXCLUIR`** (75,6 %). Por `Pregunta (origen)` (los registros compartidos cuentan en cada pregunta): `PG` (6 / 67 / 104), `PD1` (12 / 26 / 285), `PD2` (3 / 19 / 244), `PD3` (9 / 22 / 139), `PD4` (16 / 41 / 218), `PD5` (35 / 34 / 60). Los 128 registros `DUDA` pasan a cribado por resumen.

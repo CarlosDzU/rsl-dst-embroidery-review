@@ -1,0 +1,12 @@
+﻿N°,Título original,Decisión,Justificación
+781,Point-symmetric signal extension for tile-based image compression,EXCLUIR,Compresión de imágenes y procesamiento de señales; dominio completamente ajeno.
+782,AI-Driven Development Is Here: Should You Worry?,EXCLUIR,Artículo general sobre desarrollo de software con IA; ajeno a fabricación digital.
+783,A Progressive Conditional Generative Adversarial Network for Generating Dense and Colored 3D Point Clouds,EXCLUIR,GAN para generar nubes de puntos 3D; no produce archivos CAD ni instrucciones máquina.
+784,Resource Depedency Analysis in Multi-Core Systems,EXCLUIR,Análisis de dependencias en sistemas multinúcleo; arquitectura de computadores ajena a la RSL.
+785,HowTo100M: Learning a Text-Video Embedding by Watching Hundred Million Narrated Video Clips,EXCLUIR,Dataset y embeddings texto-video en visión computacional; dominio completamente ajeno.
+786,"e-Heritage, Cyber Archaeology, and Cloud Museum",EXCLUIR,Patrimonio digital y museos en la nube; dominio ajeno a fabricación digital.
+787,The Rise of Metaverse and Interoperability with Split-Protocol,EXCLUIR,Interoperabilidad de protocolos en el metaverso; sin relación con fabricación ni bordado.
+788,Is Expressiveness the Future of Software?,EXCLUIR,Ensayo general sobre expresividad en ingeniería de software; ajeno a manufactura digital.
+789,Neural Shape Parsers for Constructive Solid Geometry,DUDA,Traduce geometría a programas CAD CSG con redes neuronales; verificar si encaja en PD5.
+790,Learning Regularity in Skeleton Trajectories for Anomaly Detection in Videos,EXCLUIR,Detección de anomalías en video mediante trayectorias esqueléticas; dominio ajeno.
+791,"Ego4D: Around the World in 3,000 Hours of Egocentric Video",EXCLUIR,Dataset de video egocéntrico en visión computacional; ajeno a fabricación digital y bordado.

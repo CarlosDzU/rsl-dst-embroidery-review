@@ -1,0 +1,31 @@
+﻿N°,Título original,Decisión,Justificación
+751,Enhancing heritage-oriented design learning through a value-sensitive approach to generative AI in higher education aesthetic pedagogy,EXCLUIR,IA generativa aplicada a pedagogía estética en educación superior; sin generación de instrucciones.
+752,Generative AI for the Innovative Design of Intangible Cultural Heritage: A Review of Research by Chinese University Scholars,EXCLUIR,"Revisión de IA generativa en diseño de patrimonio cultural, sin archivos ejecutables."
+753,Quantitative control and recording of materials-synthesis processes using an automated experimentation platform,EXCLUIR,Plataforma automatizada para síntesis química de materiales; dominio ajeno a fabricación digital.
+754,Financial perceptions and AI infringement risks,EXCLUIR,Percepciones financieras y riesgos legales de IA; dominio completamente ajeno.
+755,Experimental Study on Restoration and Color-Material-Finish Semantic Redesign of Ming-style Yazi Wooden Components Empowered by Generative Al,EXCLUIR,"Rediseño estético CMF de madera histórica con IA generativa, sin instrucciones máquina."
+756,How can the integration of AI large language models and knowledge graph enhance fault diagnosis? A systematic literature review,EXCLUIR,"Revisión de LLMs y grafos para diagnóstico de fallos, no generación de instrucciones."
+757,"A Multimodal Manufacturing Safety Chatbot: Knowledge Base Design, Benchmark Development, and Evaluation of Multiple RAG Approaches",EXCLUIR,Chatbot de seguridad industrial con RAG; no traduce diseños a archivos ejecutables.
+758,Do LLMs understand shapes? Exploring STL files for automatic CAD feature recognition,DUDA,Evalúa LLMs en reconocimiento de geometría STL/CAD; verificar si abarca generación de instrucciones.
+759,Industrial Knowledge Retention with Artificial Intelligence: A Modular Architecture for Retrieval Augmented Generation Based Large Language Models in Production,EXCLUIR,"RAG con LLMs para gestión de conocimiento industrial, sin generación de archivos máquina."
+760,Human-Centered Development of a Multi-Agent AI System Based on Large Language Models for CNC Machine Tool Operation in Production,DUDA,Sistema multiagente con LLM para operación de máquinas CNC; verificar si genera código.
+761,An Investigation on Utilizing Large Language Model for Industrial Computer-Aided Design Automation,INCLUIR,Investiga el uso de LLMs para automatizar diseño CAD industrial; pertinente a PD5.
+762,FDM-bench: a domain-specific benchmark for evaluating large language models in additive manufacturing,DUDA,Benchmark de LLMs en manufactura aditiva FDM; verificar si evalúa generación de código G.
+763,Assessing the cybersecurity of connected 3D printers using large language models (LLMs),EXCLUIR,Evaluación de ciberseguridad en impresoras 3D con LLMs; ajeno a generación de diseños.
+764,Multiple External Representations (MER)–Based Multi-Agent G-Code Generation for Part Manufacturing,INCLUIR,Generación multiagente de código G para manufactura de piezas; núcleo directo de PD5.
+765,A framework of computer-aided tolerancing based on large language model and knowledge graph,DUDA,Toleranciado asistido por computadora con LLM; verificar si genera especificaciones CAD ejecutables.
+766,Policy-Guarded Explainable ML–LLM Framework for Data-Driven Control in Digital Twin Surrogate,EXCLUIR,Control de gemelo digital con ML y LLM; no traduce diseños a instrucciones.
+767,Industrial Voice User Interface for Programmable Machine Tools: Application to a 3-Axis Computer Numeric Code Milling Machine,DUDA,Interfaz conversacional de voz para fresadora CNC; verificar si usa IA generativa o LLM.
+768,Towards the Development of a Conversational CNC Assistant: Compiling a Sample of Key Questions and Procedures for Benchmarking Purposes,DUDA,Asistente conversacional CNC y benchmark; verificar si incluye generación de instrucciones ejecutables.
+769,Extracting Information from CAD Assemblies Using Large Language Models and Retrieval-Augmented Generation,EXCLUIR,"Extracción de información de ensamblajes CAD con LLM y RAG, sin generación de diseños."
+770,Leveraging Large Language Models in Engineering Design and Product Development: A Snapshot,DUDA,Panorama del uso de LLMs en diseño de ingeniería; verificar si cubre CAD ejecutable.
+771,Fostering Empathy in AI-Driven Co-Creation of CAD Models,DUDA,Cocreación de modelos CAD impulsada por IA; verificar si genera archivos CAD conversacionalmente.
+772,Labeling CAD Parts to capture Design Intent for LLMs through Machining Feature Recognition,DUDA,Etiquetado de piezas CAD para LLMs mediante reconocimiento de rasgos; verificar aporte a PD5.
+773,Development of Group Technology based Language Model for Generating Part Programs of Turning machine,INCLUIR,Modelo de lenguaje para generar programas CNC de torneado; núcleo directo de PD5.
+774,Semantic Matching and Computation-Enabled Integration of OPC UA Data into Asset Administration Shells using Large Language Models,EXCLUIR,Integración semántica OPC UA con LLMs; no traduce diseños a instrucciones de máquina.
+775,Codebook-Guided LLMs for Social Ecological Coding of Breast Cancer Screening Focus Groups,EXCLUIR,Codificación cualitativa médica sobre cáncer de mama con LLMs; dominio ajeno.
+776,FoundationPose: Unified 6D Pose Estimation and Tracking of Novel Objects,EXCLUIR,Estimación y seguimiento de pose 6D en visión computacional; ajeno a fabricación digital.
+777,LLMs as Idiomatic Decompilers: Recovering High-Level Code from x86-64 Assembly for Dart,EXCLUIR,LLMs como descompiladores de ensamblador a Dart; ingeniería de software ajena a manufactura.
+778,LuBan: Constructing Hierarchical Graphs for CAD Sketch Generation via Transformer Intermediate Outputs,INCLUIR,Modelo Transformer generativo para creación de bocetos CAD paramétricos; relevante para PD5.
+779,"Reconstruct Locally, Localize Globally: A Model Free Method for Object Pose Estimation",EXCLUIR,Estimación de pose de objetos por visión computacional; dominio ajeno a la RSL.
+780,Modeling of Volumetric Error for CNC Gear Hobbing Machine Based on Multi-body System Theory,EXCLUIR,"Modelado mecánico de error volumétrico en máquina CNC, sin IA generativa ni textil."

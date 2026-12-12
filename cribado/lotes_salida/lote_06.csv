@@ -1,0 +1,31 @@
+﻿N°,Título original,Decisión,Justificación
+151,Research on Apparel CAD Pattern Data Interchange Format Based on XML,DUDA,Formato XML para patrones CAD textiles; ambiguo si abarca bordado o interoperabilidad de máquina.
+152,From Designing Products to Fabricating Them from Planar Materials,DUDA,Diseño y fabricación en materiales planos; ambiguo si genera instrucciones para máquinas textiles.
+153,Collision Detection for Clothed Human Animation,EXCLUIR,"Detección de colisiones en animación gráfica 3D, ajena al bordado y fabricación digital."
+154,From a factory to a person: one approach for sustainable and service-oriented manufacturing scheme,EXCLUIR,"Esquema conceptual de manufactura sostenible orientada a servicios, sin bordado ni instrucciones de máquina."
+155,The Simulation of Metal Sheet Pressing Based on ANN,EXCLUIR,"Simulación de prensado metálico con redes neuronales, ajena al bordado y fabricación textil."
+156,ICCD: Interactive Continuous Collision Detection between Deformable Models Using Connectivity-Based Culling,EXCLUIR,"Detección continua de colisiones en gráficos computacionales, ajena al bordado y generación de DST."
+157,Information Processing For Mass-Customized Clothing Production,DUDA,Procesamiento en confección personalizada masiva; ambiguo si genera archivos de máquina o bordado.
+158,Advanced 3D body scanning techniques and its clinical applications,EXCLUIR,"Escaneo corporal 3D con aplicaciones clínicas médicas, ajeno al bordado y fabricación textil."
+159,"E-Negotiations, Supply Networks and Collaborative Product Development in Aerospace Manufacturing",EXCLUIR,"Negociación electrónica y cadena de suministro aeroespacial, ajena al bordado y fabricación digital textil."
+160,A Heuristic Approach to Reconstruct Triangle Mesh from Unorganized Point Cloud,EXCLUIR,"Reconstrucción geométrica genérica de mallas desde nubes de puntos, ajena a bordado y textiles."
+161,Resistive Fibre-Meshed Transducers,DUDA,Transductores textiles resistivos para computación vestible; ambiguo si evalúa fabricación mediante bordado computarizado.
+162,Efficient and Stable Simulation of Cloth Undergoing Large Rotations,EXCLUIR,"Simulación física computacional de telas en rotación, ajena al bordado e instrucciones de máquina."
+163,Furniture Design Method Based on CAD Technology,EXCLUIR,"Diseño CAD de muebles, ajeno al sector textil y sin traducción a código máquina."
+164,Development of a Remote Quick Design System for Woven Fabrics,DUDA,Sistema de diseño rápido para tejidos planos; ambiguo si genera instrucciones de máquina transferibles.
+165,Research of Individual Sheath Skirt Pattern Automatic Generation System,DUDA,Generación automática de patrones de falda personalizada; ambiguo si produce archivos ejecutables para máquina.
+166,Preface,EXCLUIR,"Prefacio editorial de memorias de congreso de gráficos computacionales, sin contenido de investigación."
+167,The Design of the Integrated E-Business System Based on CPC,EXCLUIR,"Sistema genérico de comercio electrónico empresarial, ajeno al bordado computarizado y fabricación digital."
+168,Integration of English Teaching and Internet Distance Education Based on Computer-aided Teaching,EXCLUIR,"Educación a distancia y enseñanza del inglés, completamente ajena a textiles y fabricación digital."
+169,Notice of Retraction: Direct3D Based Multi-level Tufted Carpet Appearance Simulation,EXCLUIR,"Aviso de retractación de artículo sobre simulación visual 3D de alfombras, no utilizable."
+170,Some Topics of Complicated Surfaces Modeling and their Applications,EXCLUIR,"Modelado genérico de superficies 3D, sin relación con bordado ni archivos de máquina."
+171,Creative Educational Use of Virtual Reality: Working with Second Life,EXCLUIR,"Uso educativo de realidad virtual en Second Life, completamente ajeno a textiles y fabricación."
+172,A framework for standard modular simulation,EXCLUIR,"Marco genérico de simulación modular, sin relación con bordado, textiles ni fabricación digital."
+173,Research on Virtual Manufacturing and System Structure of Complex Products,EXCLUIR,"Arquitectura genérica de manufactura virtual para productos complejos, ajena a bordado y digitalización textil."
+174,Using Web Services Implementing Collaborative Design for CAD Systems,EXCLUIR,"Diseño colaborativo genérico en sistemas CAD mediante servicios web, sin textiles ni código máquina."
+175,Web-Based Virtual Reality Catalog in Electronic Commerce,EXCLUIR,"Catálogo de realidad virtual para comercio electrónico, ajeno a bordado y fabricación digital."
+176,How the Work of Software Professionals Changes Everything,EXCLUIR,"Artículo general sobre ingeniería de software, completamente ajeno a textiles y generación de DST."
+177,Approximation of Loop Subdivision Surfaces for Fast Rendering,EXCLUIR,"Renderizado rápido de superficies de subdivisión en gráficos 3D, ajeno a bordado y textiles."
+178,grenedalf: population genetic statistics for the next generation of pool sequencing,EXCLUIR,"Software de bioinformática para genética poblacional, completamente ajeno a textiles y fabricación digital."
+179,"2nd International Conference on Mechanical Engineering, Materials Science and Civil Engineering, ICMEMSCE 2013",EXCLUIR,"Volumen completo de memorias de congreso genérico de ingeniería, no es un estudio individual."
+180,Embroidered Annular Elliptical E-Textile Antenna Sensor for Knee Effusion Diagnosis,DUDA,Antena sensor textil bordada; ambiguo si estudia digitalización o parámetros del proceso de bordado.

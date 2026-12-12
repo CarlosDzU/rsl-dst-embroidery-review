@@ -1,0 +1,31 @@
+﻿N°,Título original,Decisión,Justificación
+61,Computer simulation aids for the intelligent manufacture of quality clothing,DUDA,Simulación computacional para manufactura inteligente de prendas; verificar si incluye bordado o CAM.
+62,Real-time cloth simulation for garment CAD,EXCLUIR,"Simulación gráfica de telas en tiempo real, ajena al bordado y archivos DST."
+63,CAD/CAM technology in fashion industry,DUDA,Visión general de CAD/CAM en moda; verificar si aborda bordado o interoperabilidad.
+64,Feature based 3D garment design through 2D sketches,EXCLUIR,"Diseño 3D de prendas desde bocetos 2D, sin enfoque en bordado ni instrucciones."
+65,A digital replica of male compression underwear,EXCLUIR,"Réplica digital 3D de ropa interior de compresión, ajena al bordado y DST."
+66,From early virtual garment simulation to interactive fashion design,EXCLUIR,"Simulación virtual de prendas y diseño interactivo, sin relación con bordado ni DST."
+67,Computer - Aided of pictures construction of patterns for example of the chosen software; [Komputerowo wspomagana budowa rysunków układów szablonów na przykładzie wybranego oprogramowania],EXCLUIR,"Construcción asistida de patrones y tizadas de corte, ajena al bordado y DST."
+68,A Surface Development Method with Application in Footwear CAD/CAM,EXCLUIR,"Desarrollo geométrico de superficies para CAD/CAM de calzado, ajeno al bordado textil."
+69,"Digital embroidery: Craft and technology, education and industry",DUDA,Aborda bordado digital e industria en revista general; verificar si incluye digitalización técnica.
+70,Digital Technologies in the Sustainable Design and Development of Textiles and Clothing—A Literature Review,DUDA,Revisión de tecnologías digitales textiles sostenibles; verificar si abarca bordado o CAM.
+71,Body data-driven garment pattern construction in digital fashion innovations: a review,EXCLUIR,"Revisión sobre patronaje guiado por datos corporales, ajeno al bordado y archivos DST."
+72,Research and development: Business into transfer information and communication technology,EXCLUIR,"Transferencia empresarial de TIC, sin relación con bordado, textiles ni fabricación digital."
+73,Algorithm design for grabbing parameters based on the segment filling insertion technique,DUDA,Diseño de algoritmo textil con inserción por segmentos; verificar si aplica al bordado.
+74,Automated wet compression moulding of load-path optimised TFP preforms with low cycle times,DUDA,Preformas TFP (bordado técnico de fibras) para compuestos; verificar si analiza trayectorias.
+75,Biomimetic Approach for the Production of 3D Woven Spherical Composite Applied in Apparel Protection and Performance,EXCLUIR,"Producción de compuesto tejido 3D esférico de protección, ajeno al bordado y DST."
+76,Integrated management of production data. II; [Gestione integrata dei dati di produzione],DUDA,Gestión integrada de datos de producción textil; verificar si incluye máquinas o bordado.
+77,The Heimtextil fair: Caught between hope and fear,EXCLUIR,"Nota periodística sobre la feria textil Heimtextil, sin contenido técnico ni bordado."
+78,Digital Printing for Sampling,EXCLUIR,"Impresión digital textil para muestreo, ajeno al bordado computarizado y archivos DST."
+79,I-fiber implantation robot for composite parts,EXCLUIR,"Robot de implantación de fibras para piezas compuestas, ajeno al bordado y DST."
+80,3D virtual apparel design for industrial applications,EXCLUIR,"Diseño virtual 3D de prendas, sin enfoque en bordado ni generación de instrucciones."
+81,"Technology, the backbone of the future",DUDA,Título genérico en revista textil; verificar en resumen si es nota editorial comercial.
+82,Mechanical sensory engineering design of textile and apparel products,EXCLUIR,"Ingeniería sensorial mecánica de textiles, ajena al bordado y digitalización de archivos."
+83,Up to date quilting and embroidery machines presented at ITMA 1999; [Maşini de brodat şi de matlasat - ITMA 1999 Paris],EXCLUIR,Reseña de feria sobre máquinas de bordar presentadas en ITMA 1999.
+84,An improved marine predators algorithm for shape optimization of developable Ball surfaces,EXCLUIR,"Optimización geométrica de superficies desarrollables, ajena al bordado y generación de instrucciones."
+85,Garment mass customization methods for the cutting-related processes,EXCLUIR,"Personalización masiva enfocada en procesos de corte, ajena al bordado y archivos DST."
+86,Optimisation of GRP-flange joints,EXCLUIR,"Optimización mecánica de uniones bridadas en compuestos GRP, ajeno al sector textil."
+87,CAD/CAM opens a new world for the textile industry,DUDA,Artículo general sobre CAD/CAM textil en revista sectorial; verificar contenido técnico.
+88,"An integrated web-based platform for fabric weave design, visualization and loom-oriented data distribution",INCLUIR,Plataforma web para diseño textil y generación de datos orientados a telares.
+89,CAPtivate your customers: Embroidery digitizing for cap production,DUDA,Digitalización de bordados para gorras en revista comercial; verificar rigor técnico en resumen.
+90,Trend to intricate combinations,DUDA,Título ambiguo en revista textil; revisar resumen para evaluar relación con bordado.

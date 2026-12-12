@@ -1,0 +1,31 @@
+﻿N°,Título original,Decisión,Justificación
+661,Speed tracking control with maximal power transfer of induction motor,EXCLUIR,Control de motores de inducción; ingeniería eléctrica ajena al bordado y fabricación digital.
+662,An Interval Ranking Method of Multimedia Presentation based on Relative Query Keyword Position,EXCLUIR,Búsqueda y ranking multimedia en bases de datos; dominio ajeno al estudio.
+663,Privacy in Mobile Health Applications for Breast Cancer Patients,EXCLUIR,Privacidad en aplicaciones móviles de salud; dominio médico ajeno al estudio.
+664,Design and Implementation of a Multi-modal User Interface of the Virtual World Database System (VWDB),EXCLUIR,Interfaz multimodal para bases de datos de mundos virtuales; ajeno a fabricación digital.
+665,GenCAD-Self-Repairing: Latent Space Steering for Feasibility-Aware 3D Computer-Aided Design Generation,INCLUIR,"Generación de CAD 3D ejecutable con IA generativa y autorreparación, relevante para PD5."
+666,An automated CAD-to-XR framework based on generative AI and Shrinkwrap modelling for a User-Centred design approach,DUDA,Usa IA generativa en flujo CAD-to-XR; ambiguo si genera instrucciones ejecutables para fabricación.
+667,Between machines and art: The impact of CNC technology on artistic creation,DUDA,Impacto de CNC en creación artística; ambiguo si aborda generación automatizada de instrucciones.
+668,KlonetAI: Automating (Com)2Nets Management With Human Language Intents,EXCLUIR,Automatización de redes de telecomunicaciones; dominio ajeno a fabricación digital y textil.
+669,AutoSlice: A Fully Automatic LLM-driven Slicing Configuration Framework for Additive Manufacturing,INCLUIR,"Framework LLM que automatiza configuración de slicing para manufactura aditiva, núcleo de PD5."
+670,Knit-Edit: A Unified Multi-Task Editing Framework for Knitted Garments,DUDA,Edición multitarea de prendas tejidas; ambiguo si genera instrucciones de máquina o solo imágenes.
+671,Text2CSG: Generating CAD models from natural language via constructive solid geometry,INCLUIR,"Genera modelos CAD desde lenguaje natural mediante CSG, directamente relevante para PD5."
+672,Large Language Models for Computer-Aided Design: A Survey,INCLUIR,"Revisión sobre LLMs aplicados al diseño asistido por computador (CAD), clave para PD5."
+673,AI-Driven Generation of 3D CAD Models: A Survey,INCLUIR,"Revisión sobre generación de modelos CAD 3D mediante IA, directamente relevante para PD5."
+674,Artificial Intelligence-Driven Digital Heritage Reconstruction and Smart Design System: A Closing the Loop Case Study,DUDA,Diseño inteligente y patrimonio digital con IA; ambiguo si genera archivos de fabricación.
+675,"Digital Fabrication Involves Technologies for Planning, Controlling, and Producing Physical Products; [AI Meets Distributed Manufacturing: Wie KI die Verbreitung digitaler Fertigung fördert]",DUDA,IA aplicada a fabricación digital distribuida; ambiguo si aborda generación de instrucciones ejecutables.
+676,CAD2TechSpec: a framework for automating design processes within computer-aided design systems,DUDA,Automatización de procesos en sistemas CAD; ambiguo si traduce especificaciones a instrucciones ejecutables.
+677,"The status, evolution, and future challenges of multimodal large language models (LLMs) in parametric CAD",INCLUIR,"Analiza LLMs multimodales en CAD paramétrico, directamente alineado con PD5."
+678,"Physics-grounded multi-agent architecture for traceable, risk-aware human–AI decision support in manufacturing",DUDA,Arquitectura multiagente IA para soporte a decisiones en manufactura; ambiguo si genera instrucciones.
+679,A Self-Supervised Framework for Space Object Behaviour Characterisation,EXCLUIR,Caracterización de objetos espaciales; dominio aeroespacial ajeno a fabricación digital.
+680,LiCoCAD: A Lightweight Model–LLM Collaborative Framework for CAD Reverse Engineering From Point Clouds,INCLUIR,Framework con LLM para reconstrucción de CAD paramétrico desde nubes de puntos (PD5).
+681,Understanding the Impact of Applying Large Language Model in Engineering Design Education,EXCLUIR,Aplicación de LLMs en educación de ingeniería; no genera instrucciones ejecutables para máquinas.
+682,Large language models for G-code generation in CNC machining: A comparison of ChatGPT-3.5 and ChatGPT-4o,INCLUIR,"Evalúa ChatGPT generando código G para mecanizado CNC, núcleo exacto de PD5."
+683,Fostering creativity in engineering design through constructive dialogues with generative artificial intelligence,EXCLUIR,Diálogos con IA generativa para creatividad en diseño; no genera instrucciones ejecutables.
+684,Research on Intelligent Design Method for Gear Transmission Based on Large Language Models and Multi-agent Collaboration; [基于大语言模型和多智能体协同的齿轮传动智能设计方法研究],DUDA,Diseño inteligente de engranajes con LLMs; ambiguo si genera archivos CAD ejecutables.
+685,Generative digital twin: A Sparse-xLSTM based self-evolution hybrid modeling approach for complex equipment,EXCLUIR,Modelado de gemelo digital para equipos complejos; no genera instrucciones de fabricación.
+686,Retrieval-Augmented Semantic Mapping for Vulnerability Detection via Multi-View Code Similarity,EXCLUIR,Detección de vulnerabilidades de software; dominio de ciberseguridad ajeno a fabricación digital.
+687,Artificial Intelligence enhanced smart welding islands: Foundation models revolutionizing manufacturing,DUDA,Modelos fundacionales en celdas de soldadura; ambiguo si traducen diseños a instrucciones ejecutables.
+688,An agentic-AI method for 2D legacy to 3D CAD model reconstruction,INCLUIR,"IA agéntica que reconstruye modelos CAD 3D desde planos 2D, relevante para PD5."
+689,CNC Milling Optimization via Intelligent Algorithms: An AI-Based Methodology,DUDA,Optimización de fresado CNC con IA; ambiguo si emplea IA generativa o genera código.
+690,Execution-Supervised Text-to-CAD Generation for Reliable AI-Assisted Parametric Design,INCLUIR,"Generación Text-to-CAD supervisada por ejecución para diseño paramétrico, núcleo exacto de PD5."

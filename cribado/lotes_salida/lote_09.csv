@@ -1,0 +1,31 @@
+﻿N°,Título original,Decisión,Justificación
+241,Genetic Diversity and Natural Selection of Plasmodium vivax Merozoite Surface Protein 8 in Global Populations,EXCLUIR,Dominio ajeno de parasitología molecular y genética de malaria.
+242,Genetic diversity of native Bulgarian sheep breeds based on the mitochondrial D-loop sequence analysis,EXCLUIR,Dominio ajeno de genética animal y razas ovinas.
+243,Genetic connectivity and regional differentiation of Calanus sinicus in Korean coastal wates with a focus on Yeosu Bay,EXCLUIR,Dominio ajeno de biología marina y genética de poblaciones.
+244,Genomic diversity and signals of selection processes in wild and farm-reared red-legged partridges (Alectoris rufa),EXCLUIR,Dominio ajeno de genómica animal y genética de aves.
+245,A Design Support Method for Automation System Configuration Using Model-Based Simulation,EXCLUIR,Configuración genérica de sistemas de automatización ajena al bordado y a generación DST.
+246,Example-Based Automatic Caricature Generation,EXCLUIR,Generación gráfica de caricaturas sin relación con bordado ni instrucciones de máquinas.
+247,Deep Learning-based Type Identification of Volumetric MRI Sequences,EXCLUIR,Dominio ajeno de imágenes médicas por resonancia magnética.
+248,Optimizing Packet Transmission Scheduling for Enhanced Web QoE in Wireless LAN,EXCLUIR,Dominio ajeno de redes inalámbricas y planificación de paquetes.
+249,XTestGen: Natural Language to Maintainable E2E Test Scripts with LLMs,EXCLUIR,"LLM para scripts de pruebas de software, no genera instrucciones para máquinas de fabricación."
+250,A Frame Aggregation Extension of Routing Algorithm for Wireless Mesh Networks,EXCLUIR,Dominio ajeno de algoritmos de enrutamiento en redes inalámbricas mesh.
+251,ConPath: A Coordinator for Optimized Network Paths and Automated Traffic Handling,EXCLUIR,Dominio ajeno de optimización de rutas y tráfico en redes.
+252,A Proposal of a Minimal-State Processing Search Algorithm for Link Scheduling Problems in Packet Radio Networks,EXCLUIR,Dominio ajeno de redes de radio y planificación de enlaces.
+253,Detecting functionally similar code within the same project,EXCLUIR,Dominio ajeno de ingeniería de software y detección de clones de código.
+254,Efficient Query Evaluation in XML Information Subscription Systems,EXCLUIR,Dominio ajeno de bases de datos y evaluación de consultas XML.
+255,Real-Time Designing Software for the Sewing Path Design on the Broidery Industry,INCLUIR,Propone software en tiempo real para diseñar trayectorias de costura en bordado industrial.
+256,A Local Currency System Reflecting Variety of Values with a Swarm Intelligence,EXCLUIR,"Dominio ajeno de economía, monedas locales e inteligencia de enjambre."
+257,Proposal of Methods of Interactive Art to Empower Japanese Local City: The Work &quot;Counters&quot; in Kameyama Triennale,EXCLUIR,Dominio ajeno de arte interactivo y diseño cultural urbano.
+258,Research on Noise Control and Simulation Optimization of Cooling Fan in Ship Display Console,EXCLUIR,"Dominio ajeno de ingeniería naval, acústica y ventiladores de refrigeración."
+259,Lazy XML Parsing/Serialization Based on Literal and DOM Hybrid Representation,EXCLUIR,Dominio ajeno de servicios web y parseo de documentos XML.
+260,Learning Sign-Constrained Support Vector Machines,EXCLUIR,Algoritmo genérico de aprendizaje automático sin relación con bordado ni fabricación.
+261,A Proposal of Fixed Backoff-time Switching Method by Link Activation Rate for Wireless Mesh Networks,EXCLUIR,Dominio ajeno de protocolos de acceso en redes inalámbricas mesh.
+262,An Extension of Active Access-Point Selection Algorithm for Throughput Maximization in Wireless Mesh Networks,EXCLUIR,Dominio ajeno de selección de puntos de acceso en redes inalámbricas.
+263,Comparative Quality Evaluation of TV Contents Based on Web Analysis,EXCLUIR,Dominio ajeno de medios televisivos y análisis web.
+264,News Recommendation Based On Multi-Feature Sequence Transformer,EXCLUIR,Dominio ajeno de recomendación de noticias y procesamiento de texto.
+265,Genetic Algorithm for the Design of Confronting Two-Pair Primers,EXCLUIR,Dominio ajeno de bioinformática y diseño de cebadores genéticos.
+266,Improving classification accuracy in crowdsourcing through hierarchical reorganization,EXCLUIR,Dominio ajeno de big data y clasificación mediante crowdsourcing.
+267,Efficient Web Services Message Exchange by SOAP Bundling Framework,EXCLUIR,Dominio ajeno de servicios web distribuidos y mensajería SOAP.
+268,Extracting the Liver and Tumor from Abdominal CT Images,EXCLUIR,Dominio ajeno de procesamiento de imágenes médicas tomográficas.
+269,An Internet Gateway Access-Point Selection Problem forWireless Infrastructure Mesh Networks,EXCLUIR,Dominio ajeno de redes móviles e infraestructura inalámbrica mesh.
+270,A non-rigid registration method for medical volume data using 3D Phase-Only Correlation,EXCLUIR,Dominio ajeno de registro de imágenes médicas volumétricas.

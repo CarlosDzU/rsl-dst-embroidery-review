@@ -1,0 +1,31 @@
+﻿N°,Título original,Decisión,Justificación
+601,Apparel Africa and the Middle East: Embroidery developments,EXCLUIR,"Nota comercial regional de revista sectorial textil, sin enfoque científico ni técnico."
+602,Reinterpretations by Carol Shinn & Alice Kettle,EXCLUIR,"Artículo divulgativo sobre artistas textiles, sin digitalización ni tecnología de bordado computarizado."
+603,Combining strings and fibers with additive manufacturing designs,EXCLUIR,"Manufactura aditiva con cuerdas y fibras, sin relación con bordado ni traducción IA."
+604,Embroidery at the IMB: Small is quite enough,EXCLUIR,"Nota de feria comercial IMB en revista sectorial, sin estudio técnico-científico."
+605,Hybrid embroidery: Exploring interactive fabrication in handcrafts,DUDA,Fabricación interactiva en bordado híbrido; ambiguo si desarrolla herramienta de digitalización o arte.
+606,Modeling embroidered contacts for electronics in textiles,DUDA,Modelado de contactos bordados para e-textiles; ambiguo si estudia digitalización o parámetros.
+607,The application of robotics and artificial intelligence in embroidery: challenges and benefits,INCLUIR,"Aplicación de robótica e IA en bordado, analizando retos y beneficios tecnológicos."
+608,Freehand machine embroidery product development based on random stitching styles; [乱针绣风格写意机绣产品的研发],INCLUIR,Desarrollo de bordado a máquina basado en estilos de puntada aleatoria.
+609,Identity parade,EXCLUIR,"Artículo divulgativo de artesanía en revista Crafts, ajeno al bordado computarizado."
+610,"Automatic machine embroidery image color analysis system, part III: Integration of machine embroidery image color analysis system",INCLUIR,Integración de sistema automático de análisis de color para bordado a máquina.
+611,Development and application of tassel embroidery technology in computer embroidery,INCLUIR,Desarrollo y aplicación de tecnología de bordado de borlas en bordado computarizado.
+612,All wound up,EXCLUIR,"Nota de revista comercial sectorial (Stitches Magazine), sin enfoque científico-técnico."
+613,Force-amplified soft electromagnetic actuators,EXCLUIR,"Actuadores electromagnéticos blandos, sin mención de bordado ni generación de archivos textiles."
+614,Africa and the Middle East: Embroidery - The sky's the limit,EXCLUIR,Nota comercial regional sobre mercado de bordado en revista sectorial.
+615,GeoMagic,EXCLUIR,"Nota comercial en revista sectorial Printwear, sin estudio científico-técnico."
+616,Portable Respiration Monitoring System with an Embroidered Capacitive Facemask Sensor,DUDA,Sensor capacitivo bordado para monitoreo respiratorio; ambiguo si aborda digitalización o proceso.
+617,Automatic machine embroidery image color analysis system. Part I: Using Gustafson-Kessel clustering algorithm in embroidery fabric color separation,INCLUIR,Algoritmo de agrupamiento para separación automática de color en bordado a máquina.
+618,Construction and digital quantitative analysis of the needlework system of Changzhou random-stitch embroidery; [常州乱针绣针法体系构建与数字量化分析],INCLUIR,Construcción y análisis cuantitativo digital del sistema de puntadas de bordado.
+619,OriStitch: A Machine Embroidery Workflow to Turn Existing Fabrics into Self-Folding 3D Textiles,INCLUIR,Flujo de trabajo de bordado a máquina para fabricar textiles 3D autoplegables.
+620,EmTex: Prototyping Textile-Based Interfaces through An Embroidered Construction Kit,DUDA,Kit de construcción bordado para interfaces textiles; ambiguo si estudia digitalización de puntadas.
+621,PEDOT:PSS-modified cotton conductive thread for mass manufacturing of textile-based electrical wearable sensors by computerized embroidery,DUDA,Hilo conductor para manufactura masiva por bordado computarizado; ambiguo si estudia digitalización.
+622,LeatherBoard: Sustainable On-body Rapid Prototyping with Leather Scraps and Machine Embroidery,DUDA,Prototipado rápido con cuero y bordado a máquina; ambiguo si trata digitalización.
+623,Machine embroidery of light-emitting textiles with multicolor electroluminescent threads,DUDA,Bordado a máquina con hilos electroluminiscentes; ambiguo si evalúa digitalización o maquinaria.
+624,A survey of methods and tools to detect recent and strong positive selection,EXCLUIR,"Métodos para detectar selección positiva en genética evolutiva, dominio biológico ajeno."
+625,"Mitochondrial genetic markers based phylogenetic analyses of Hyalomma dromedarii Koch, 1844 (Acari: Ixodidae)",EXCLUIR,"Análisis filogenético mitocondrial de garrapatas, dominio biológico ajeno al estudio."
+626,Phylogeography and demographic dynamics of Rhipicephalus microplus from North India,EXCLUIR,"Filogeografía y demografía genética de garrapatas, dominio biológico ajeno al bordado."
+627,Genetic polymorphisms of Plasmodium vivax ookinete (sexual stage) surface proteins (Pvs25 and Pvs28) from Thailand,EXCLUIR,"Polimorfismos genéticos de parásitos de malaria, dominio biomédico ajeno al estudio."
+628,"First record of the green mussel Perna viridis (Mytilidae: Bivalvia: Mollusca) in the Mediterranean Sea and occurrence of Perna perna on Alexandria coast, Egypt: Morphological and molecular analyses",EXCLUIR,"Biología marina y taxonomía molecular de moluscos bivalvos, ajeno a fabricación digital."
+629,Chloroplast DNA reveals genetic population structure in Sinomenium acutum in subtropical China,EXCLUIR,"Estructura genética poblacional de planta medicinal, dominio botánico ajeno al estudio."
+630,Positive selection footprints and haplotype distribution in the genome of dromedary camels,EXCLUIR,"Genómica y selección positiva en camellos dromedarios, dominio biológico ajeno al bordado."

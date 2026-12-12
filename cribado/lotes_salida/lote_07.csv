@@ -1,0 +1,31 @@
+﻿N°,Título original,Decisión,Justificación
+181,Study on Stitching Simulation of the Miao Embroidery Art Style; [苗绣艺术风格针迹模拟研究],INCLUIR,"Simulación computacional de puntadas de bordado, directamente relevante para generación de puntadas."
+182,Keeping it real,EXCLUIR,Nota editorial de revista comercial sin contenido científico ni técnico identificable.
+183,MANUFACTURING NOVEL TEXTILE WEARABLES THROUGH KIRIGAMI-INSPIRED COMPUTERIZED EMBROIDERY STITCHING,INCLUIR,"Aplica puntadas de bordado computarizado a manufactura textil, relevante para procesos DST."
+184,Living up to its reputation as world's competitive fair,EXCLUIR,Nota comercial sobre una feria textil sin contenido técnico ni científico.
+185,Utilization of MultiLevel Drawing Technology for Computer-Based Embroidery Employing Computerized Digital Technology,INCLUIR,Propone tecnología digital de dibujo multinivel aplicada directamente al bordado computarizado.
+186,Textile-finishing & promotion exhibition 2004,EXCLUIR,Nota comercial sobre una feria de acabado textil y promoción.
+187,Harvesting education,EXCLUIR,Nota comercial de revista promocional sin relación con generación de archivos DST.
+188,Parameter Extraction Framework for Substrate-Dependent Compact Models of GaN HEMTs,EXCLUIR,Dominio ajeno de electrónica de microondas y modelado de transistores GaN.
+189,Research on the technology of computer aided irregular needling embroidery,INCLUIR,Investiga tecnología asistida por computadora para generación de puntadas irregulares en bordado.
+190,Leap of faith,EXCLUIR,Nota editorial de revista comercial sin contenido técnico sobre digitalización de bordado.
+191,Chenille embroidery,DUDA,Artículo breve de revista del sector; ambiguo si aborda digitalización o técnica comercial.
+192,Development of prediction model through linear multiple regression for the prediction of longitudinal stiffness of embroidered fabric,DUDA,Evalúa rigidez de tela bordada; ambiguo si vincula parámetros de digitalización o puntadas.
+193,"SNiPlay: A web-based tool for detection, management and analysis of SNPs. Application to grapevine diversity projects",EXCLUIR,Dominio ajeno de bioinformática y genética de plantas sin relación textil.
+194,Automated Textile Circuit Generation using Machine Vision and Embroidery Technique,INCLUIR,Propone generación automatizada de circuitos mediante visión artificial y técnica de bordado.
+195,Function solving for conceptual design of mechatronic system based on interface matching,EXCLUIR,Diseño conceptual mecatrónico ajeno al bordado y sin generación de instrucciones de máquina.
+196,Dream living,EXCLUIR,Nota editorial de revista comercial sin contenido técnico ni científico identificable.
+197,Electrical conductivity of Embroidery Design for Wearable Applications,DUDA,"E-textil bordado; ambiguo si analiza digitalización, parámetros de puntada o solo conductividad."
+198,"SVAMP: Sequence variation analysis, maps and phylogeny",EXCLUIR,Dominio ajeno de bioinformática y análisis de secuencias genéticas.
+199,"Comments of the governmnet officials, exhibitors and organizers",EXCLUIR,Nota comercial con testimonios de feria textil sin contenido científico.
+200,Improving fabric handling,DUDA,Título genérico sobre manejo de telas; ambiguo si involucra automatización de bordado.
+201,"Machine embroidery: Tools, techniques, and technologies",INCLUIR,"Aborda directamente herramientas, técnicas y tecnologías aplicadas al bordado computarizado a máquina."
+202,17th Annual computerized embroidery machine guide,EXCLUIR,Guía comercial anual de catálogo de máquinas en revista del sector.
+203,A Sub⁃Image Retrieval Algorithm based on Folded Multi-Hollow Pyramid Pooling and Attention Mechanism; [基于生成学习的刺绣针迹生成与建模],INCLUIR,Trata generación y modelado de puntadas de bordado mediante aprendizaje generativo.
+204,Fast plug-in method for parzen probability density estimator applied to genetic neutrality study,EXCLUIR,Dominio ajeno de genética de poblaciones y estimación estadística de neutralidad.
+205,Correcting for Bias in Estimates of θw and Tajima's D From Missing Data in Next-Generation Sequencing,EXCLUIR,Dominio ajeno de genética molecular y estadística Tajima's D en secuenciación.
+206,Transversion and Positive Directional Selection Determine the Major Driving Force for Quorum Sensing Genes Evolution in Multi-Drug Resistant Pseudomonas aeruginosa,EXCLUIR,Dominio ajeno de biología molecular y evolución genética bacteriana.
+207,An Efficient Coalescent Model for Heterochronously Sampled Molecular Data,EXCLUIR,Dominio ajeno de estadística genética y modelado de datos moleculares.
+208,DNA variants and population structure of Magelang ducks across generation,EXCLUIR,Dominio ajeno de genética animal y agricultura tropical.
+209,Multivariate phase-type theory for the site frequency spectrum,EXCLUIR,Dominio ajeno de biología matemática y genética de poblaciones.
+210,Designing and developing a high-resolution melting technique for accurate identification of Leishmania species by targeting amino acid permease 3 and cytochrome oxidase II genes using real-time PCR and in silico genetic evaluation,EXCLUIR,Dominio ajeno de parasitología médica y diagnóstico genético por PCR.

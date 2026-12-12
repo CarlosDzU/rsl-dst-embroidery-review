@@ -1,0 +1,31 @@
+﻿N°,Título original,Decisión,Justificación
+541,Fast and Accurate Facial Pose Estimation by Aligning a 3D Appearance Model,EXCLUIR,"Estimación de pose facial en visión computacional, ajeno al bordado y fabricación digital."
+542,A Review of Non-Invasive HbA1c and Blood Glucose Measurement Methods,EXCLUIR,"Medición biomédica de glucosa en sangre, sin relación con bordado ni fabricación."
+543,Detecting Incorrect Build Rules,EXCLUIR,"Detección de reglas de compilación en software, ajeno a textiles y bordado."
+544,A Development of Environment Verification System â€œView-Aidâ€ Using Digital Wireless Camera for Low Vision,EXCLUIR,"Sistema asistivo para baja visión con cámara, sin relación con bordado textil."
+545,Caregiver Support System for Nursing Care for Older Adults,EXCLUIR,"Sistema de apoyo a cuidadores de adultos mayores, dominio ajeno al estudio."
+546,"Cyber-Physical Disaster Drill: Preliminary Results and Social Challenges of the First Attempts to Unify Human, ICT and AI in Disaster Response",EXCLUIR,"Simulacro de respuesta a desastres con TIC e IA, ajeno a fabricación."
+547,Estimating changes in a cognitive performance using heart rate variability,EXCLUIR,"Estimación cognitiva por variabilidad cardíaca, dominio biomédico ajeno al bordado."
+548,Making One Object Look Like Another: Controlling Appearance Using a Projector-Camera System,EXCLUIR,"Control de apariencia con proyector y cámara, ajeno a fabricación digital textil."
+549,RESP: Shortest-Path-Based Cache Replacement in a Transcoding Proxy,EXCLUIR,"Reemplazo de caché en proxy de transcodificación, ajeno al bordado y textiles."
+550,ANN Modeling of Micro-Machined Gas Sensor Signals,EXCLUIR,"Modelado de señales de sensores de gas MEMS, dominio ajeno al estudio."
+551,View Operations on Objects with Roles for a Statically Typed Database Language,EXCLUIR,"Operaciones de vistas en lenguajes de bases de datos, ajeno a fabricación."
+552,Provenance-Aware Sensor Data Storage,EXCLUIR,"Almacenamiento de datos de sensores con procedencia, sin relación con bordado."
+553,E-Government Challenge in Disaster Evacuation Response: The Role of RFID Technology in Building Safe and Secure Local Communities,EXCLUIR,"Gobierno electrónico y evacuación ante desastres con RFID, ajeno al sector textil."
+554,A Dynamic Cache Scheme for Multimedia Streams on Heterogeneous Networking Environments,EXCLUIR,"Caché dinámico para flujos multimedia en redes, ajeno al bordado computarizado."
+555,Web Pre-fetching at Proxy Server Using Sequential Data Mining,EXCLUIR,"Precarga web en servidores proxy mediante minería secuencial, ajeno al estudio."
+556,A Knowledge-aware and Time-sensitive Financial News Recommendation System Based on Firm Relation Derivation,EXCLUIR,"Recomendación de noticias financieras, dominio ajeno al bordado y fabricación digital."
+557,Towards a hybrid method for detecting critical protein residues,EXCLUIR,"Detección bioinformática de residuos proteicos críticos, sin relación con textiles."
+558,A Proposal of a Simplified Jumping Distance Measurement Method for Ski Jumper&#x27;s Motion Monitoring System Using Terrestrial Magnetism and Acceleration Sensors,EXCLUIR,"Monitoreo deportivo de distancia en salto de esquí, ajeno al bordado."
+559,Finding Evidences by Crowdsourcing,EXCLUIR,"Búsqueda de evidencias mediante crowdsourcing en big data, dominio ajeno."
+560,A Task Assignment Method Considering Inclusiveness and Activity Degree,EXCLUIR,"Asignación de tareas en crowdsourcing y big data, sin relación con fabricación."
+561,An Angle Measurement Method by Using Terrestrial Magnetism Sensors on a Ski Jumper&#x27;s Motion Monitoring System,EXCLUIR,"Medición angular en monitoreo de salto de esquí, ajeno al sector textil."
+562,On Automatic Flying Distance Measurement on Ski Jumper&#x27;s Motion Monitoring System,EXCLUIR,"Medición automática de vuelo en salto de esquí, dominio ajeno al estudio."
+563,Collaborative navigation systems for collision avoidance,EXCLUIR,"Navegación colaborativa para evitar colisiones, ajeno al bordado y fabricación digital."
+564,The Ones that Got Away: False Negative Estimation Based Approaches for Gold Farmer Detection,EXCLUIR,"Detección de fraude en videojuegos en línea, dominio ajeno al estudio."
+565,A Study on Sensor Multiplicity in Optical Fiber Sensor Networks,EXCLUIR,"Multiplicidad en redes de sensores de fibra óptica, sin relación con bordado."
+566,Programmable and Scalable Embroidery Textile Resistive Pressure Sensors for Integrated Multifunctional Smart Wearable Systems,DUDA,Sensores textiles bordados programables; ambiguo si estudia digitalización o generación de archivos.
+567,EmbroForm: Digital Fabrication of Soft Freeform Objects with Machine Embroidered Pull-up Strings,INCLUIR,Fabricación digital de objetos flexibles mediante bordado a máquina.
+568,Bioelectronic Wearable Sensors Produced by Computerized Embroidery Using a Dual Thread Approach,DUDA,Sensores bioelectrónicos por bordado computarizado; ambiguo si evalúa digitalización o proceso.
+569,Embrogami: Shape-Changing Textiles with Machine Embroidery,INCLUIR,Textiles transformables fabricados con bordado a máquina en contexto de fabricación digital.
+570,SkinLace: Freestanding Lace by Machine Embroidery for On-Skin Interface,DUDA,Encaje bordado a máquina para interfaces sobre piel; ambiguo si estudia digitalización.

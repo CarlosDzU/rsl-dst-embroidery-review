@@ -1,0 +1,31 @@
+﻿N°,Título original,Decisión,Justificación
+91,Feasibility study of CAD and CAM technology in garments industries of Bangladesh,DUDA,Estudio genérico de CAD/CAM en confección; ambiguo si abarca bordado o instrucciones de máquina.
+92,Implementation of CAD/CAM in textile industry,DUDA,Implementación genérica de CAD/CAM textil; no precisa si cubre bordado o instrucciones de máquina.
+93,"Advanced technologies, the growth driver of apparel industry",EXCLUIR,"Nota comercial genérica sobre crecimiento textil, sin enfoque en bordado ni instrucciones de máquina."
+94,A cut above the rest,EXCLUIR,"Nota periodística o comercial de revista del sector, sin carácter técnico-científico sobre digitalización."
+95,Direct 3D printing of polymers onto textiles: Experimental studies and applications,EXCLUIR,"Impresión 3D de polímeros sobre textiles, ajena al bordado computarizado y generación de DST."
+96,Special software systems for textile industry,DUDA,Software textil genérico; no especifica si aborda digitalización de bordado o es nota comercial.
+97,IMB 2003 - Cologne,EXCLUIR,"Nota comercial y reseña de feria textil (IMB 2003), sin investigación técnica."
+98,"Measuring the technological development of textiles and clothing industry in Hong Kong, Italy and the USA: Using a 'technometric' approach",EXCLUIR,"Análisis económico-sectorial de desarrollo tecnológico textil, sin digitalización ni generación de instrucciones de máquina."
+99,Optimized division algorithm applied to the pattern design of the segment filling insertion technique,DUDA,Algoritmo de división para diseño de patrones textiles; ambiguo si aplica a bordado computarizado.
+100,Istanbul international textile machinery exhibition,EXCLUIR,"Reseña de feria comercial de maquinaria textil, sin estudio técnico sobre digitalización o bordado."
+101,Jakob Müller AG: Systems and solutions for narrow fabrics,EXCLUIR,"Nota comercial sobre maquinaria para tejidos estrechos, ajena al bordado y archivos DST."
+102,Influence of Modern Technology Adoption on Production Efficiency and Quality Output Among Medium and Large-Scale Garment Firms in Ghana,EXCLUIR,"Estudio de gestión sobre adopción tecnológica en confección, sin digitalización de bordado ni DST."
+103,Selection signatures of wool color in Gangba sheep revealed by genome-wide SNP discovery,EXCLUIR,"Estudio de genética animal sobre color de lana, completamente ajeno a fabricación digital."
+104,Conductive fiber-based RFID sensor for real-time urine monitoring in smart diapers,DUDA,Sensor textil RFID con fibra conductora; ambiguo si analiza el proceso de bordado computarizado.
+105,Numerical and experimental investigation of the ballistic performance of hybrid woven and embroidered-based soft armour under ballistic impact,DUDA,Armadura blanda con componentes bordados; ambiguo si estudia digitalización o solo desempeño balístico.
+106,Morphology transition engineering on MgO for enhanced dye adsorption without using surfactants as sacrifice templates,EXCLUIR,"Química de materiales para adsorción de tintes, ajena al bordado y fabricación digital."
+107,Highly sensitive and extremely durable wearable e-textiles of graphene/carbon nanotube hybrid for cardiorespiratory monitoring,DUDA,Textil electrónico portátil de monitoreo; ambiguo si evalúa el proceso de bordado o digitalización.
+108,Design and fabrication of Zeolite Socony Mobil-5 incorporated ZnO composite for enhanced visible light photocatalytic performance,EXCLUIR,"Química de materiales fotocatalíticos, sin relación con bordado ni fabricación digital textil."
+109,Actual path prediction and correction in tailored fiber placement process through a machine-learning algorithm,INCLUIR,Algoritmo de ML para predecir y corregir trayectorias en colocación bordada de fibras (TFP).
+110,Xiang embroidery image generation via improved DCGAN - WGAN - GP hybrid model: Unleashing the potential of digital heritage,DUDA,Generación de imágenes de bordado con GAN; ambiguo si produce puntadas o solo imágenes.
+111,An automatic method for generating stylized 2D animations of ethnic embroidery patterns based on an improved conditional GAN (cGAN),EXCLUIR,"IA generativa para animaciones 2D visuales de bordado, sin generación de instrucciones de máquina."
+112,SolunumWear: A smart textile system for dynamic respiration monitoring across various postures,DUDA,Sistema textil inteligente de monitoreo respiratorio; ambiguo si estudia digitalización o proceso de bordado.
+113,Integrating toda embroidery with pre-consumer textile waste: A sustainable approach to fashion production and cultural preservation,EXCLUIR,"Sostenibilidad y preservación cultural de bordado artesanal, sin digitalización ni instrucciones de máquina."
+114,"Resensing Visions: A Convivial Approach to Future-Making from a Global South Context in Hermosillo, Mexico",EXCLUIR,"Diseño social y cultural del Sur Global, ajeno al bordado computarizado y fabricación digital."
+115,Filament stitching: An architected printing strategy to mitigate anisotropy in 3D-Printed engineered cementitious composites (ECC),EXCLUIR,"Impresión 3D de compuestos cementicios; término 'stitching' metafórico, ajeno a textiles y bordado."
+116,Optimization of an Innovative Design System for Han Embroidery Dresses Based on Image Matching Method,DUDA,Sistema de diseño para vestidos bordados; ambiguo si genera puntadas o solo diseño visual.
+117,"Prevalence and associated Factors of Musculoskeletal Disorders among Garment Workers in Haiphong, Vietnam: A Cross-Sectional Study",EXCLUIR,"Estudio de salud ocupacional en trabajadores textiles, ajeno a digitalización y fabricación digital."
+118,Development of Karawo Motif Design System Based on Philosophical Values of Gorontalo Regional Culture,DUDA,Sistema de diseño de motivos de bordado Karawo; ambiguo si incluye digitalización para máquina.
+119,"Piercing the domestic surface: Embroidery artists' perspectives on trauma, family roots, and identity - as a foundation for embroidery’s roles in art therapy",EXCLUIR,"Uso terapéutico y artístico del bordado manual en psicoterapia, ajeno a tecnología textil."
+120,Study on the electrical properties and structural influence of silver-coated conductive embroidered mesh in flexible electronic clothing,DUDA,Malla conductora bordada para ropa electrónica; ambiguo si evalúa parámetros de digitalización del bordado.

@@ -1,0 +1,31 @@
+﻿N°,Título original,Decisión,Justificación
+1,BioKnit,DUDA,Título ambiguo sobre tejido computacional en arquitectura; no aclara generación de instrucciones.
+2,When all the problems are little ones,DUDA,Título genérico y ambiguo en revista textil; requiere resumen para evaluar relevancia.
+3,Efficiency marker evaluation based on optimized deep learning supported by Bayesian optimization technique,EXCLUIR,"Evalúa eficiencia de tizada en corte textil, ajeno al bordado o instrucciones."
+4,Basic colour management,DUDA,Gestión de color en revista de bordado; requiere resumen para verificar alcance.
+5,Transformative effect of 3D sampling technology for the ready-made garment industry: A review,EXCLUIR,"Revisión sobre muestreo virtual 3D en confección, sin enfoque en bordado ni DST."
+6,All-3D apparel development: Establishing the rules to enable 3D weaving from 3D digital garments,DUDA,Conversión de prendas digitales 3D a tejido 3D; verificar transferibilidad a DST.
+7,Diffusion and performance of CAD/CAM in the U.S. textile and apparel industry,DUDA,Adopción y desempeño general de CAD/CAM textil; no aclara si incluye bordado.
+8,Shape decomposition algorithm in embroidery,INCLUIR,Algoritmo de descomposición de formas aplicado directamente al bordado computarizado.
+9,Seamless architecture digital fabrication research for integrated design innovation,EXCLUIR,"Fabricación digital en arquitectura, ajeno al bordado textil y sin IA generativa."
+10,That certain something,DUDA,Título ambiguo en revista textil; revisar resumen para confirmar relación con bordado.
+11,It's relative!: Taking embroidery digitizing to the next level,DUDA,Trata digitalización de bordados en revista comercial; verificar rigor técnico en resumen.
+12,Development directions in the construction of the processing machines; [Entwicklungsrichtungen in der Konstruktion der Verarbeitungsmaschinen],EXCLUIR,"Construcción general de máquinas de procesamiento, ajeno al bordado y digitalización DST."
+13,AMCL Global Village promises to be the showcase of technological advancement in the textile & garment machinery,EXCLUIR,Nota comercial sobre exhibición de maquinaria textil en feria.
+14,CAD/CAM systems for the made-to-measure clothing trade,DUDA,CAD/CAM para confección a medida; verificar si abarca bordado o instrucciones.
+15,Oerlikon Saurer: New CAD/CAM embroidery software; [Oerlikon Saurer: Neue CAD/CAM-Stickerei-Software],DUDA,Software CAD/CAM de bordado; verificar en resumen si es técnico o nota comercial.
+16,Image-processing in textiles,DUDA,Revisión amplia de procesamiento de imágenes textiles; verificar si incluye bordado.
+17,CAD/CAM of clothing laser cutting,EXCLUIR,"Enfocado en corte láser de prendas, sin relación con bordado ni DST."
+18,Data transfer via the Internet is high on the agenda; [Datentransfer uber Internet hoch im Kurs],DUDA,Nota sobre transferencia de datos textiles; verificar si trata archivos de máquina.
+19,The Effect of Acidic Immersion Media on the Flexural Properties of a High-Performance Fiber-Reinforced CAD/CAM Technopolymer,EXCLUIR,"Propiedades de polímero CAD/CAM en medio ácido, ajeno a fabricación textil."
+20,Development and application of fused deposition molding 3D printing technology in textile and fashion design,EXCLUIR,"Impresión 3D FDM en moda, ajeno al bordado computarizado y archivos DST."
+21,Configurations of cutting bed based on different fabrics,EXCLUIR,"Configuración de mesas de corte textil, sin relación con bordado ni DST."
+22,Tote systems Australia - On the front line,EXCLUIR,Nota comercial sobre una empresa australiana del sector textil.
+23,Croatia: Croatian textile and wearing apparel industry,EXCLUIR,"Informe económico del sector textil croata, sin digitalización ni bordado."
+24,"The role of gamut, intuition and engagement in colour management in a design context",EXCLUIR,"Gestión del color en diseño y tintorería, ajeno al bordado y DST."
+25,A marriage of interests; [Un matrimonio d'interesse],DUDA,Título metafórico en revista de tecnología textil; verificar si es nota comercial.
+26,Take advantage of digital opportunities,DUDA,Artículo general en revista Printwear; verificar en resumen si aborda digitalización técnica.
+27,Saurer highlights at CITMA 2006: Presenting brand-new developments,EXCLUIR,Nota comercial sobre novedades de maquinaria en la feria CITMA 2006.
+28,Development of CAD/CAM system and profile measuring device for CNC grinding machine to obtain an optimal grinding speed,EXCLUIR,"CAD/CAM para rectificadora CNC metálica, ajeno al sector textil y sin IA generativa."
+29,Virtualisation of textiles for improved efficiency of a garment design process; [Virtualizacija testila za povećanje učinovitosti procesa oblikovanja odjeće],EXCLUIR,"Virtualización textil para diseño de prendas, sin bordado ni instrucciones de máquina."
+30,Savings in dyeing department thanks to CAD CAM,EXCLUIR,"Uso de CAD/CAM en tintorería textil, ajeno al bordado y archivos DST."

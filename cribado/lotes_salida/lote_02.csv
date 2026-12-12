@@ -1,0 +1,31 @@
+﻿N°,Título original,Decisión,Justificación
+31,Implementation of Selected Assumptions of the Industry 4.0 Concept for the Clothing Sector—The Case of a Personalized Women’s Dress,DUDA,Industria 4.0 en prenda personalizada; verificar si incluye bordado o archivos de máquina.
+32,AI-driven mass personalized customization in fashion: An intelligent manufacturing paradigm,DUDA,Personalización masiva con IA en moda; verificar si aborda generación de instrucciones.
+33,Monitoring quality,DUDA,Monitoreo de calidad en revista de bordado; verificar si es técnico o comercial.
+34,South Chinese underwear offensive; [Die südchinesische Wäscheoffensive],EXCLUIR,"Nota comercial sobre mercado textil chino, ajena al bordado y digitalización."
+35,Jakob Müller AG offers systems & solutions for the narrow fabrics and label industry,EXCLUIR,Nota comercial de empresa sobre maquinaria para tejidos estrechos y etiquetas.
+36,Design of optimized surface passing through a given geodesic,EXCLUIR,"Modelado geométrico de superficies geodésicas, ajeno al bordado y generación de instrucciones."
+37,Development of a flexible customised compression garment pattern design system,EXCLUIR,"Diseño de patrones para prendas médicas de compresión, ajeno al bordado y DST."
+38,Individualized Garment Pattern Generation in Batches Based on Biarc and Ezdxf,DUDA,Generación automatizada de patrones DXF personalizados; verificar transferibilidad a instrucciones textiles.
+39,New developments in digital textile,DUDA,Título genérico sobre avances textiles digitales; verificar si es nota comercial o técnica.
+40,Investigation into fabric spirality in various knitted fabrics and its effect on efficiency in apparel manufacturing,EXCLUIR,"Estudia espiralidad en tejidos de punto, ajeno al bordado y digitalización de archivos."
+41,SITRA Golden Jubilee seminar: Instrumentation and Quality Assurance for Garment Industry,EXCLUIR,"Reseña de seminario sobre calidad textil, sin enfoque en bordado ni DST."
+42,Garment pattern generation from body scan data,EXCLUIR,"Generación de patrones de prendas desde escaneo corporal, ajeno al bordado y DST."
+43,"The international conference-textiles and digital technology, Kolding, Denmark; [Tekstil in digitalna tehnologija konferenca textiles and digital technology, kolding, Danska]",EXCLUIR,"Crónica de conferencia sobre textiles digitales, sin estudio técnico de bordado o DST."
+44,How to... Place an embroidery-digitizing order,EXCLUIR,"Nota comercial sobre cómo encargar digitalización de bordados, sin aporte técnico."
+45,Dream living,DUDA,Título ambiguo en revista de bordado; verificar en resumen si es nota comercial.
+46,Development of Enhanced Image Processing Algorithms for Precision Laser Cutting in Textile Automation,EXCLUIR,"Algoritmos de visión para corte láser textil, ajeno al bordado y archivos DST."
+47,The full package,DUDA,Título ambiguo en revista textil; revisar resumen para descartar nota comercial.
+48,Application of CAD/CAM Systems in the Design of Woven Textiles,DUDA,Aplicación de CAD/CAM al diseño de tejidos planos; verificar generación de instrucciones.
+49,On an integrated process and machinery concept for economic industrialized production of higher quality wind turbine rotor blades,EXCLUIR,"Manufactura industrial de palas de aerogeneradores en compuestos, ajeno al bordado textil."
+50,Design framework for a seamless smart glove using a digital knitting system,DUDA,Diseño de guante inteligente en tejido digital; verificar generación de instrucciones de máquina.
+51,The Inoplast group: Resolutely forward-looking,EXCLUIR,"Nota comercial sobre empresa de materiales compuestos, ajena al sector textil."
+52,Designing the future,DUDA,Título genérico en revista textil; verificar en resumen si aborda CAD o bordado.
+53,Printwear and Promotion 2009; [Printwear and Promotion 2009],EXCLUIR,Nota comercial sobre la feria Printwear and Promotion 2009.
+54,Keeping it real,DUDA,Título ambiguo en revista de bordado; verificar en resumen si tiene contenido técnico.
+55,Reduction of material consumption for garments from checked fabrics,EXCLUIR,"Optimización de consumo de tela en corte de cuadros, ajeno al bordado DST."
+56,Automatic identifying weave patterns for double-layer weft woven fabric,EXCLUIR,"Identificación automática de ligamentos en tejido plano, ajeno al bordado y DST."
+57,Texture mapping-based virtual simulation of striped jacquard fabrics,EXCLUIR,"Simulación visual de tejidos jacquard por mapeo de texturas, sin instrucciones de máquina."
+58,Exploring mass customization and textile application in medical products: re-designing scoliosis brace for shorter production lead time and better quality of life,EXCLUIR,"Rediseño textil de corsé médico para escoliosis, ajeno al bordado y archivos DST."
+59,Wings Systems Ltd. presents the latest 'member' of its embroidery software family: DRAWings,DUDA,Presentación de software de bordado DRAWings; verificar en resumen si es nota comercial.
+60,AIGC-Driven Yao Embroidery Digitization: LoRA-Enhanced Generative Modeling for Cultural Heritage Preservation and Market Innovation,INCLUIR,Digitalización de bordado mediante IA generativa y LoRA; directamente relevante para la RSL.

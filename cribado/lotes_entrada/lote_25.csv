@@ -1,0 +1,31 @@
+﻿N°,Título original,Revista,Año de la publicación,Pregunta (origen)
+721,An open-source application for ecodesign in conceptual 3D modelling with large language models support,Journal of Cleaner Production,2025,PD5
+722,A Solver-Aided Hierarchical Language for LLM-Driven CAD Design,Computer Graphics Forum,2025,PD5
+723,From Sim to 6DOF: Deep Learning for Real-Time Satellite Pose Estimation from Resolved Ground-Based Imagery,Aerospace,2026,PD5
+724,Improving the ability of pre-trained language model by imparting large language model's experience,Journal of Systems and Software,2026,PD5
+725,A Generative AI-Enhanced Mobile Learning Framework for Adaptive Human–Machine Collaboration,International Journal of Interactive Mobile Technologies,2026,PD5
+726,Knowledge graph enhanced large language model framework for causal chain reasoning in industrial fault diagnosis,Expert Systems with Applications,2026,PD5
+727,Using artificial intelligence to optimize g-code files for fused filament fabrication/fused deposition modeling technology,Advances in Science and Technology Research Journal,2025,PD5
+728,BePilot: An AI Programming Assistant for Compiler Backend Development,ACM Transactions on Software Engineering and Methodology,2026,PD5
+729,SELECTED ISSUES REGARDING AI-ASSISTED DESIGN OF SUPERHARD GRINDING PINS AND GRINDING WHEELS CAD MODELS,Journal of Machine Engineering,2025,PD5
+730,"What characteristics make ChatGPT effective for software issue resolution? An empirical study of task, project, and conversational signals in GitHub issues",Empirical Software Engineering,2026,PD5
+731,Multimodal GPT model for assisting thyroid nodule diagnosis and management,npj Digital Medicine,2025,PD5
+732,BIGcad: Assisting 3D CAD Modeling with Workflow Graph-Driven Bayesian Command Inferences,Archives of Design Research,2025,PD5
+733,CADialogue: A multimodal LLM-powered conversational assistant for intuitive parametric CAD modeling,CAD Computer Aided Design,2026,PD5
+734,Text-to-CadQuery: Automating CAD Model Generation from Text with Scalable Large Language Models,IEEE Transactions on Automation Science and Engineering,2026,PD5
+735,LLM4CAD: Multimodal Large Language Models for Three-Dimensional Computer-Aided Design Generation,Journal of Computing and Information Science in Engineering,2025,PD5
+736,HIPPo: Harnessing Image-to-3D Priors for Model-Free Zero-Shot 6D Pose Estimation,IEEE Robotics and Automation Letters,2025,PD5
+737,AutoMEX: Streamlining material extrusion with AI agents powered by large language models and knowledge graphs,Materials and Design,2025,PD5
+738,Exploring the Capabilities of an LLM from CFD Simulations of Turbulent Flow in a Manifold,Applied Sciences (Switzerland),2026,PD5
+739,CAD-Coder: An Open-Source Vision-Language Model for Computer-Aided Design Code Generation,Journal of Mechanical Design,2026,PD5
+740,MM-CAD: A Multi-Modal CAD Dataset and Benchmark for Cross-Modal Geometric Learning,Computer Graphics Forum,2026,PD5
+741,Learning-based 3D CAD model generation in mechanical engineering: A survey,Advanced Engineering Informatics,2026,PD5
+742,On a Hybrid CNN-Driven Pipeline for 3D Defect Localisation in the Inspection of EV Battery Modules,Sensors,2025,PD5
+743,Grammar-obeying program synthesis: A novel approach using large language models and many-objective genetic programming,Computer Standards and Interfaces,2025,PD5
+744,Hybrid CNN–Graph Transformer Encoder with Autoregressive Decoding for CAPP-GPT,Manufacturing Letters,2026,PD5
+745,An application of generative AI for knitted textile design in fashion,Design Journal,2024,PD5
+746,"Artificial Intelligence for Engineering-Grade Parametric CAD: A Critical Review of Representations, Large Language Models, and Agentic Design Systems",Machines,2026,PD5
+747,Fault diagnosis for Computer Numerical Control lathes based on the fine-tuned large language model,Journal of the Franklin Institute,2026,PD5
+748,BladeSynth: A High-Quality Rendering-Based Synthetic Dataset for Aero Engine Blade Defect Inspection,Scientific Data,2025,PD5
+749,Industrial knowledge-enhanced fault diagnosis method: Integrating LLM and knowledge graph for fault reasoning and maintenance recommendation in CNC machine tools,Computers and Industrial Engineering,2026,PD5
+750,Interactive computer-aided diagnosis on medical image using large language models,COMMUNICATIONS ENGINEERING,2024,PD5

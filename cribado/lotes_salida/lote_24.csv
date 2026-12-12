@@ -1,0 +1,31 @@
+﻿N°,Título original,Decisión,Justificación
+691,Harnessing Generative AI for Lung Nodule Spiculation Characterization,EXCLUIR,IA generativa en imágenes médicas pulmonares; dominio clínico ajeno a fabricación digital.
+692,CADmium: Fine-Tuning Code Language Models for TextDriven Sequential CAD Design,INCLUIR,Fine-tuning de LLMs de código para diseño CAD secuencial desde texto (PD5).
+693,A Novel LLM-Assisted Approach for Automated Mechanical Design of Regularized Geometries in CAD System,INCLUIR,Enfoque asistido por LLM para diseño automatizado de geometrías en sistemas CAD (PD5).
+694,A Three-Layer Runtime Constraint Verification Framework with Self-Correction for AI-Generated Parametric CAD Models,INCLUIR,"Verificación y autocorrección de modelos CAD paramétricos generados por IA, núcleo de PD5."
+695,Beyond Accuracy: Evaluating and Explaining the Capability Boundaries of Large Language Models in Syntax-Preserving Code Translation,EXCLUIR,Traducción general de código de software con LLMs; sin relación con fabricación digital.
+696,Sustainable Design on Intangible Cultural Heritage: Miao Embroidery Pattern Generation and Application Based on Diffusion Models,DUDA,Genera patrones de bordado con modelos de difusión; ambiguo si produce archivos de máquina.
+697,Zero-to-CAD: Agentic Synthesis of Interpretable CAD Programs at Million-Scale Without Real Data,INCLUIR,"Síntesis agéntica de programas CAD interpretables mediante IA, núcleo directo de PD5."
+698,Large language model-empowered next-generation computer-aided engineering,DUDA,LLMs aplicados a ingeniería asistida por computador (CAE); ambiguo si genera archivos CAD/fabricación.
+699,Large Language Models for Computer-Aided Design Fine Tuned: Dataset and Experiments,INCLUIR,"Evalúa LLMs ajustados para diseño asistido por computador (CAD), directamente alineado con PD5."
+700,CADDesigner: Conceptual CAD model generation with a general-purpose agent,INCLUIR,"Generación de modelos CAD mediante un agente de propósito general, relevante para PD5."
+701,Automated physics-based modeling of construction equipment through data fusion,EXCLUIR,Modelado físico de equipos de construcción; dominio ajeno a bordado y fabricación digital.
+702,A stretch too far for seamless knitting,EXCLUIR,Nota comercial en revista sectorial de tejido; sin componente científico ni generación de instrucciones.
+703,Hand-drawn sketch to parametric 3D CAD using a multimodal LLM and an intermediate representation,INCLUIR,"Traduce bocetos a CAD 3D paramétrico mediante LLM multimodal, núcleo exacto de PD5."
+704,A Comprehensive Review on Generative and Parametric Approaches in Cloud - Based CAD/CAM Platforms for 3D Printing Applications,INCLUIR,Revisión de enfoques generativos y paramétricos en plataformas CAD/CAM para fabricación aditiva (PD5).
+705,Intelligent Fault Diagnosis for CNC Through the Integration of Large Language Models and Domain Knowledge Graphs,EXCLUIR,Diagnóstico de fallas CNC con LLMs; no traduce diseños a instrucciones de fabricación.
+706,HitL-MKF: Human-in-the-loop multi-level knowledge fusion for domain knowledge graph construction using large language models,EXCLUIR,Construcción de grafos de conocimiento con LLMs; sin generación de instrucciones de fabricación.
+707,LLMCfuzz: A Fuzz Testing Method for Aero Engine Compilers Based on Large Language Models; [LLMCfuzz:基于大语言模型的航空发动机编译器模糊测试方法],EXCLUIR,Pruebas fuzzing de compiladores aeronáuticos con LLMs; ajeno a fabricación textil y CAD.
+708,A Human-AI Collaborative Model Involving Humanoid Robots to Alleviate the Physical and Mental Burden of Delivery Workers,EXCLUIR,Robótica colaborativa para repartidores; dominio logístico ajeno a fabricación digital.
+709,Comparative assessment of AI-based tools for generating 3D models from text-to-3D and image-to-3D workflows,DUDA,Evalúa herramientas IA text/image-to-3D; ambiguo si producen archivos CAD o ejecutables para fabricación.
+710,Generative AI meets CAD: enhancing engineering design to manufacturing processes with large language models,INCLUIR,"Integra LLMs e IA generativa en procesos CAD hacia manufactura, núcleo de PD5."
+711,GuideCAD: A Lightweight Multimodal Framework for 3D CAD Model Generation via Prefix Embedding,INCLUIR,"Framework multimodal para generación de modelos CAD 3D ejecutables, relevante para PD5."
+712,"Knowledge graph fusion with large language models for accurate, explainable manufacturing process planning",DUDA,Planificación de procesos de manufactura con LLMs; ambiguo si genera instrucciones ejecutables.
+713,ChatCNC: Conversational machine monitoring via large language model and real-time data retrieval augmented generation,EXCLUIR,Monitoreo conversacional de máquinas CNC con LLM; no genera instrucciones desde especificaciones.
+714,GenCode: A generic data augmentation framework for boosting deep learning-based code understanding,EXCLUIR,Aumento de datos para comprensión de código de software; ajeno a fabricación digital.
+715,AI-Driven Optimization of Functional Feature Placement in Automotive CAD,DUDA,Optimización con IA en CAD automotriz; ambiguo si emplea modelos generativos o traducción.
+716,Integrated Application of Overall Equipment Effectiveness and Free Generative-AI Tools to Improve Productivity in a CNC Machining Cell,DUDA,Usa IA generativa en celda CNC para productividad; ambiguo si genera código ejecutable.
+717,From dialogue to design: GenAI-Based automation of parametric modeling and sizing tasks in CAD workflows,INCLUIR,"Automatiza modelado CAD paramétrico a partir de diálogo con IA generativa, núcleo de PD5."
+718,Benchmarking text-to-3D generative AI outputs for additive manufacturing,INCLUIR,"Evalúa modelos text-to-3D de IA generativa para fabricación aditiva, directamente relevante para PD5."
+719,A multimodal benchmark for editable constraint preserving history based CAD modeling,INCLUIR,"Benchmark multimodal para modelado CAD paramétrico editable basado en historial, clave para PD5."
+720,Towards agentic smart design: An industrial large model-driven human-in-the-loop agentic workflow for geometric modelling,INCLUIR,"Flujo agéntico con modelos grandes para modelado geométrico industrial, relevante para PD5."

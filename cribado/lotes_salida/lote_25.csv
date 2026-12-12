@@ -1,0 +1,31 @@
+﻿N°,Título original,Decisión,Justificación
+721,An open-source application for ecodesign in conceptual 3D modelling with large language models support,DUDA,Usa LLM en modelado 3D conceptual; no queda claro si genera instrucciones ejecutables.
+722,A Solver-Aided Hierarchical Language for LLM-Driven CAD Design,INCLUIR,LLM genera diseños CAD mediante lenguaje jerárquico; núcleo directo de PD5.
+723,From Sim to 6DOF: Deep Learning for Real-Time Satellite Pose Estimation from Resolved Ground-Based Imagery,EXCLUIR,Estimación de pose satelital por visión; ajeno a fabricación digital y bordado.
+724,Improving the ability of pre-trained language model by imparting large language model's experience,EXCLUIR,Mejora genérica de modelos de lenguaje sin aplicación a generación de instrucciones.
+725,A Generative AI-Enhanced Mobile Learning Framework for Adaptive Human–Machine Collaboration,EXCLUIR,"IA generativa aplicada a aprendizaje móvil educativo, sin generación de instrucciones máquina."
+726,Knowledge graph enhanced large language model framework for causal chain reasoning in industrial fault diagnosis,EXCLUIR,"LLM para diagnóstico industrial de fallos, no genera archivos ni instrucciones de diseño."
+727,Using artificial intelligence to optimize g-code files for fused filament fabrication/fused deposition modeling technology,DUDA,"Optimiza código G con IA, pero no especifica si usa IA generativa o LLM."
+728,BePilot: An AI Programming Assistant for Compiler Backend Development,EXCLUIR,Asistente IA para desarrollo de compiladores; ajeno a fabricación digital y bordado.
+729,SELECTED ISSUES REGARDING AI-ASSISTED DESIGN OF SUPERHARD GRINDING PINS AND GRINDING WHEELS CAD MODELS,DUDA,Diseño de modelos CAD asistido por IA; ambiguo si emplea IA generativa o LLM.
+730,"What characteristics make ChatGPT effective for software issue resolution? An empirical study of task, project, and conversational signals in GitHub issues",EXCLUIR,ChatGPT para resolución de incidencias en GitHub; ajeno a fabricación digital.
+731,Multimodal GPT model for assisting thyroid nodule diagnosis and management,EXCLUIR,Modelo GPT aplicado a diagnóstico médico de tiroides; dominio ajeno.
+732,BIGcad: Assisting 3D CAD Modeling with Workflow Graph-Driven Bayesian Command Inferences,DUDA,Infiere comandos CAD 3D mediante grafos bayesianos; verificar si aporta a PD5.
+733,CADialogue: A multimodal LLM-powered conversational assistant for intuitive parametric CAD modeling,INCLUIR,Asistente conversacional multimodal con LLM para modelado CAD paramétrico; núcleo de PD5.
+734,Text-to-CadQuery: Automating CAD Model Generation from Text with Scalable Large Language Models,INCLUIR,LLMs traducen texto a código CadQuery para generación automática de modelos CAD.
+735,LLM4CAD: Multimodal Large Language Models for Three-Dimensional Computer-Aided Design Generation,INCLUIR,LLMs multimodales para generar diseños CAD 3D; directamente pertinente para PD5.
+736,HIPPo: Harnessing Image-to-3D Priors for Model-Free Zero-Shot 6D Pose Estimation,EXCLUIR,Estimación de pose 6D por visión computacional; sin relación con generación de instrucciones.
+737,AutoMEX: Streamlining material extrusion with AI agents powered by large language models and knowledge graphs,DUDA,Agentes LLM para manufactura por extrusión; verificar si generan instrucciones ejecutables.
+738,Exploring the Capabilities of an LLM from CFD Simulations of Turbulent Flow in a Manifold,EXCLUIR,LLM aplicado a simulaciones CFD de flujo turbulento; ajeno a fabricación digital.
+739,CAD-Coder: An Open-Source Vision-Language Model for Computer-Aided Design Code Generation,INCLUIR,Modelo visión-lenguaje para generación de código CAD; directamente relevante para PD5.
+740,MM-CAD: A Multi-Modal CAD Dataset and Benchmark for Cross-Modal Geometric Learning,DUDA,Dataset y benchmark CAD multimodal; verificar si evalúa generación CAD mediante IA generativa.
+741,Learning-based 3D CAD model generation in mechanical engineering: A survey,DUDA,Revisión sobre generación de modelos CAD 3D basada en aprendizaje; verificar alcance generativo.
+742,On a Hybrid CNN-Driven Pipeline for 3D Defect Localisation in the Inspection of EV Battery Modules,EXCLUIR,Inspección de defectos en baterías EV con CNN; dominio ajeno.
+743,Grammar-obeying program synthesis: A novel approach using large language models and many-objective genetic programming,EXCLUIR,Síntesis general de programas con LLM; sin aplicación a máquinas de fabricación.
+744,Hybrid CNN–Graph Transformer Encoder with Autoregressive Decoding for CAPP-GPT,INCLUIR,Modelo GPT para planificación de procesos de manufactura (CAPP); relevante para PD5.
+745,An application of generative AI for knitted textile design in fashion,DUDA,IA generativa para diseño textil tejido; ambiguo si genera instrucciones ejecutables por máquina.
+746,"Artificial Intelligence for Engineering-Grade Parametric CAD: A Critical Review of Representations, Large Language Models, and Agentic Design Systems",INCLUIR,Revisión sobre LLMs y sistemas agénticos para CAD paramétrico; núcleo de PD5.
+747,Fault diagnosis for Computer Numerical Control lathes based on the fine-tuned large language model,EXCLUIR,"LLM para diagnóstico de fallos en tornos CNC, no genera instrucciones de diseño."
+748,BladeSynth: A High-Quality Rendering-Based Synthetic Dataset for Aero Engine Blade Defect Inspection,EXCLUIR,Dataset sintético para inspección de álabes aeronáuticos; ajeno a fabricación digital textil.
+749,Industrial knowledge-enhanced fault diagnosis method: Integrating LLM and knowledge graph for fault reasoning and maintenance recommendation in CNC machine tools,EXCLUIR,"LLM para diagnóstico y mantenimiento de máquinas CNC, no genera instrucciones ejecutables."
+750,Interactive computer-aided diagnosis on medical image using large language models,EXCLUIR,Diagnóstico médico por imágenes con LLM; dominio completamente ajeno.
