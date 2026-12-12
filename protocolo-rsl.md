@@ -290,3 +290,14 @@ TS=(("DST file" OR "DST files" OR Tajima OR embroider* OR knit* OR "G-code" OR "
 - Query y filtro: se leen de la sección 3 de este protocolo (bloque de código o campos de ScienceDirect, y la línea "Filtros aplicados (ejecutada)").
 - Total de resultados: entradas contadas en `bibtex/<bd>/{PX}*.bib`. En IEEE CSDL, las partes `-A/-B/-C` de un mismo export se suman en una sola fila. En ScienceDirect PD5, cada sub-búsqueda (`PD5-A/B/C`) tiene su propia fila; PD5-A queda con 0.
 - Fecha de búsqueda: fecha de modificación del archivo exportado (aproximación a la fecha de descarga; corregir a mano si difiere).
+
+---
+
+## 8. Deduplicación de `Plantilla-BD.csv`
+
+- Script: `scripts/04_deduplicar_plantilla_bd.py` (ejecutar con `python3 scripts/04_deduplicar_plantilla_bd.py` desde la raíz, después de `02_bib_a_plantilla_bd.py`).
+- Detección determinista en dos pasadas: (1) DOI normalizado exacto; (2) título normalizado exacto (sin mayúsculas, acentos ni puntuación) con año compatible (diferencia ≤ 1 o año vacío).
+- Registro conservado en cada grupo: el que aporta más datos (más columnas llenas; en empate, más caracteres; luego el N° más bajo). Sus campos vacíos se completan con los de los duplicados, y `Pregunta (origen)` y `Clave BibTeX` reúnen los valores de todo el grupo (p. ej., `PG; PD1; PD4`).
+- Salidas: `Plantilla-BD.csv` deduplicado y renumerado; `cribado/Plantilla-BD_antes_dedup.csv` (copia original, que no se sobrescribe si ya existe); `cribado/duplicados_auditoria.csv` (cada registro eliminado, con el conservado, el criterio y la comparación de columnas llenas; los N° se refieren a la copia original).
+- Resultado: 1436 registros → 645 duplicados eliminados (620 por DOI, 25 por título + año) → **791 registros únicos**.
+- Para regenerar desde cero: borrar `cribado/Plantilla-BD_antes_dedup.csv`, ejecutar `02_bib_a_plantilla_bd.py --forzar` y luego este script.
