@@ -345,3 +345,12 @@ TS=(("DST file" OR "DST files" OR Tajima OR embroider* OR knit* OR "G-code" OR "
 - Script: `scripts/09_enriquecer_scimago.py` (ejecutar con `python3 scripts/09_enriquecer_scimago.py` desde la raíz).
 - Fuente: `~/Descargas/scimagojr 2025.csv`, excluyendo actas de conferencias/congresos y cruzando por título normalizado (con decodificación HTML y variantes bilingües `/`).
 - Salidas: actualiza `País de la Revista (scimago)`, `URL Solo Revista` y `Q(Scimago)` en `Plantilla-BD.csv`, y exporta las revistas únicas sin coincidencia a `cribado/revistas_sin_scimago.csv`.
+
+---
+
+## 14. Renombrado de los PDF descargados
+
+- Script: `scripts/10_renombrar_pdfs.py` (desde la raíz). Sin argumentos hace una simulación; `--aplicar` renombra; `--revertir` restaura los nombres anteriores usando el índice.
+- Entrada: `articulos_pdf/NNN - Título.pdf`, donde `NNN` es el N° del artículo en `Plantilla-BD.csv`.
+- Salida: `articulos_pdf/XXX__titulo_en_snake_case.pdf`, con numeración correlativa según el orden de N° (al menos dos dígitos; con 125 archivos son tres: `001`…`125`). El título sale de `Título original` de `Plantilla-BD.csv`, sin acentos ni signos y recortado a 100 caracteres.
+- Trazabilidad: `articulos_pdf/indice_pdfs.csv` relaciona cada número nuevo con su N° de `Plantilla-BD.csv`, el nombre anterior y el título completo. Si el índice ya existe, el script no vuelve a renombrar.

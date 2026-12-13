@@ -42,6 +42,7 @@ Plantilla-BD.csv            Registros únicos (791) con columnas de templates/Pl
 Plantilla-Busqueda.csv      Una fila por búsqueda ejecutada
 bibtex/<bd>/                Exports originales (scopus, wos, sciencedirect, ieee)
 bibtex/{PX}.bib             Consolidados por pregunta, sin deduplicar
+articulos_pdf/              PDFs XXX__titulo.pdf + indice_pdfs.csv (número ↔ N° de Plantilla-BD)
 cribado/                    Auditorías, lotes_entrada/, lotes_salida/ y cribado_titulo.csv
 templates/                  Plantillas vacías (no modificar)
 scripts/                    Pipeline numerado (ver sección 4)
@@ -60,6 +61,7 @@ scripts/                    Pipeline numerado (ver sección 4)
 | `scripts/07_traducir_resumenes_aws.py` | Traduce los resúmenes de `Plantilla-BD.csv` al español con AWS Translate y terminología custom `rsl-bordado-es` |
 | `scripts/08_traducir_titulos_aws.py` | Traduce los títulos de `Plantilla-BD.csv` al español con AWS Translate (`auto` → `es`) y terminología `rsl-bordado-es` |
 | `scripts/09_enriquecer_scimago.py` | Rellena `País de la Revista`, `URL Solo Revista` y `Q(Scimago)` en `Plantilla-BD.csv` desde `scimagojr 2025.csv` |
+| `scripts/10_renombrar_pdfs.py` | Renombra `articulos_pdf/` a `XXX__titulo_snake_case.pdf` (orden por N°) y guarda la correspondencia en `articulos_pdf/indice_pdfs.csv`; `--revertir` deshace |
 
 ## 5. Siguiente paso: cribado por resumen (casos DUDA)
 
@@ -88,7 +90,7 @@ scripts/                    Pipeline numerado (ver sección 4)
 ## 6. Reglas de trabajo
 
 1. **No leer completos los archivos grandes** (`Plantilla-BD.csv`, `cribado/*.csv`, `bibtex/*.bib`). Para inspeccionar esquemas, conteos o subconjuntos, usar scripts Python cortos.
-2. **Los scripts nuevos van en `scripts/`**, con un prefijo numérico de dos dígitos según su orden de ejecución (el siguiente libre es `10_`) y rutas relativas a la raíz (`Path(__file__).resolve().parent.parent`).
+2. **Los scripts nuevos van en `scripts/`**, con un prefijo numérico de dos dígitos según su orden de ejecución (el siguiente libre es `11_`) y rutas relativas a la raíz (`Path(__file__).resolve().parent.parent`).
 3. **Cada script nuevo se registra en `protocolo-rsl.md`** (nueva sección numerada). Este `AGENTS.md` se actualiza para reflejar el estado actual.
 4. **No sobrescribir trabajo manual:** no ejecutar `02_bib_a_plantilla_bd.py --forzar` una vez que haya ediciones en `Plantilla-BD.csv`.
 5. **Lotes de subagentes:** ~30 títulos por lote. Cada lote de salida debe conservar 1:1 los `N°` del lote de entrada, y esto se valida con un script antes de consolidar.
