@@ -329,3 +329,11 @@ TS=(("DST file" OR "DST files" OR Tajima OR embroider* OR knit* OR "G-code" OR "
 - Credenciales: leídas desde `.env` (`aws_access_key_id`, `aws_secret_access_key`, región por defecto `us-east-1`).
 - Terminología personalizada: registra/actualiza `rsl-bordado-es` en AWS Translate (`DST`, `archivo DST`, `Tajima`, `puntada satén`, `trayectoria de puntada`, `generación de puntadas`, `digitalización de bordados`, `bordado computarizado`, `bordado a máquina`, `rotura de hilo`, `código G`, `CAD/CAM`, `LLM`).
 - Ejecución: traduce en lotes de 50 registros con guardado incremental en la columna `Resumen Traducido (Si corresponde)` de `Plantilla-BD.csv` (780 resúmenes traducidos, 0 errores; los 11 restantes no tenían resumen en origen).
+
+---
+
+## 12. Traducción automática de títulos con AWS Translate
+
+- Script: `scripts/08_traducir_titulos_aws.py` (ejecutar con `uv run --with boto3 python3 scripts/08_traducir_titulos_aws.py` desde la raíz).
+- Credenciales y terminología: reutiliza `.env` y la terminología `rsl-bordado-es` registrada en AWS Translate.
+- Ejecución: usa `SourceLanguageCode="auto"` y `TargetLanguageCode="es"` en lotes de 50 registros con guardado incremental en `Título Original traducido (Si corresponde - o sea corresponde si esta en otro idioma)` de `Plantilla-BD.csv` (omitiendo los que ya estuvieran en español). Resultado: **791 títulos traducidos**, 0 ya en español, 0 errores.
