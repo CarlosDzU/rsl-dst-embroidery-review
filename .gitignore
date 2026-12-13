@@ -1,3 +1,18 @@
 .env
 articulos_incluidos/
 zenodo/
+
+# No publicar (copyright de editoriales / manuscrito inédito hasta su aceptación)
+articulos_pdf/*.pdf
+articulos_txt/*.md
+bibtex/
+cribado/lotes_extraccion_entrada/
+guide-authors.md
+manuscrito/plantilla_springer/
+manuscrito/secciones/
+manuscrito/manuscript.*
+manuscrito/cover_letter.txt
+manuscrito/sn-jnl.cls
+manuscrito/sn-mathphys-num.bst
+scripts/19_ensamblar_manuscrito.py
+__pycache__/

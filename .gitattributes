@@ -1,0 +1,3 @@
+# Git guarda estos CSV sin las columnas de resumen (ver scripts/26_filtro_git_sin_resumenes.py)
+Plantilla-BD.csv filter=sinresumenes
+cribado/Plantilla-BD_antes_dedup.csv filter=sinresumenes

@@ -80,6 +80,7 @@ scripts/                    Pipeline numerado (ver sección 4)
 | `scripts/23_traducir_archivos_adicionales_aws.py` | Traduce al inglés (AWS Translate) los textos libres de los Additional files 3 y 4 a una caché `manuscrito/datos/traducciones_en.json`; `uv run --with boto3` |
 | `scripts/24_preparar_articulos_incluidos.py` | Crea `articulos_incluidos/` (gitignored): enlaces duros a los 111 PDF incluidos + `articulos_incluidos.bib` para Zotero con PDF adjuntos |
 | `scripts/25_empaquetar_zenodo.py` | Genera `zenodo/rsl_dst_replication_package_v1.zip` (gitignored) para Zenodo, sin resúmenes, PDF ni credenciales |
+| `scripts/26_filtro_git_sin_resumenes.py` | Filtro git (`.gitattributes`) que guarda `Plantilla-BD.csv` y `cribado/Plantilla-BD_antes_dedup.csv` sin columnas de resumen; también se usó para reescribir el historial |
 | `scripts/21_generar_archivos_adicionales.py` | Genera Additional files 1–4 (`.xlsx`) en `manuscrito/archivos_adicionales/` y comprueba que cuadran con el embudo PRISMA; ejecutar con `uv run --with openpyxl` |
 
 ## 5. Siguiente paso: decisiones pendientes del manuscrito
@@ -87,6 +88,7 @@ scripts/                    Pipeline numerado (ver sección 4)
 - **PRISMA 2020:** decidir cómo cubrir los ítems marcados `NOT REPORTED` en `Additional_file_1_PRISMA_2020_checklist.xlsx` (11/18 riesgo de sesgo, 14/21 sesgo de publicación, 15/22 certeza de la evidencia, 24a/24b registro y protocolo). Al cambiarlos, actualizar la lista `PRISMA` del script 21 y regenerar.
 - **Transparencia de IA:** hecho (Gemini 4 Hydrogen/Neon en Antigravity; Claude Opus 5.5, esfuerzo medio). No existe registro de una muestra verificada a mano: el autor revisó varios artículos al azar (número y cuáles no registrados) y las correcciones también se hicieron con IA; así se declara en las secciones 3.4 y 7.7 y en la declaración de IA.
 - **Zenodo:** DOI reservado 10.5281/zenodo.25161933, ya citado en el manuscrito y la carta. Falta subir `zenodo/rsl_dst_replication_package_v1.zip` y publicar el registro (si los datos cambian, regenerar con el script 25 y publicar una nueva versión).
+- **GitHub:** el historial se reescribió (2026-12-13) sin PDF, textos completos, exports, resúmenes ni manuscrito (ver sección 6, regla 7). El manuscrito se añade tras la aceptación (quitarlo de `.gitignore`).
 - **Referencias sin DOI:** resuelto; excluidas con el script 22 (111 incluidos).
 
 ### Criterios de cribado (aplicables a título y resumen)
@@ -109,8 +111,9 @@ scripts/                    Pipeline numerado (ver sección 4)
 ## 6. Reglas de trabajo
 
 1. **No leer completos los archivos grandes** (`Plantilla-BD.csv`, `cribado/*.csv`, `bibtex/*.bib`). Para inspeccionar esquemas, conteos o subconjuntos, usar scripts Python cortos.
-2. **Los scripts nuevos van en `scripts/`**, con un prefijo numérico de dos dígitos según su orden de ejecución (el siguiente libre es `26_`) y rutas relativas a la raíz (`Path(__file__).resolve().parent.parent`).
+2. **Los scripts nuevos van en `scripts/`**, con un prefijo numérico de dos dígitos según su orden de ejecución (el siguiente libre es `27_`) y rutas relativas a la raíz (`Path(__file__).resolve().parent.parent`).
 3. **Cada script nuevo se registra en `protocolo-rsl.md`** (nueva sección numerada). Este `AGENTS.md` se actualiza para reflejar el estado actual.
 4. **No sobrescribir trabajo manual:** no ejecutar `02_bib_a_plantilla_bd.py --forzar` una vez que haya ediciones en `Plantilla-BD.csv`.
 5. **Lotes de subagentes:** ~30 títulos por lote. Cada lote de salida debe conservar 1:1 los `N°` del lote de entrada, y esto se valida con un script antes de consolidar.
 6. **Idioma:** documentación y comunicación en español.
+7. **Repositorio público:** no versionar PDF, textos completos, exports de `bibtex/`, resúmenes ni el manuscrito (ya están en `.gitignore`). En un clon nuevo configurar el filtro: `git config filter.sinresumenes.clean "python3 scripts/26_filtro_git_sin_resumenes.py"`, `git config filter.sinresumenes.smudge cat`, `git config filter.sinresumenes.required true`. Cuidado: `git checkout`/`restore` de `Plantilla-BD.csv` lo sobrescribe con la versión sin resúmenes.

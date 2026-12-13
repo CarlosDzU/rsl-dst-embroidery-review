@@ -17,7 +17,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 BD_PATH = ROOT / "Plantilla-BD.csv"
-SCIMAGO_PATH = Path("~/Descargas/scimagojr 2025.csv")
+SCIMAGO_PATH = Path("~/Descargas/scimagojr 2025.csv").expanduser()
 SIN_MATCH_PATH = ROOT / "cribado" / "revistas_sin_scimago.csv"
 
 CONF_RE = re.compile(
