@@ -337,3 +337,11 @@ TS=(("DST file" OR "DST files" OR Tajima OR embroider* OR knit* OR "G-code" OR "
 - Script: `scripts/08_traducir_titulos_aws.py` (ejecutar con `uv run --with boto3 python3 scripts/08_traducir_titulos_aws.py` desde la raíz).
 - Credenciales y terminología: reutiliza `.env` y la terminología `rsl-bordado-es` registrada en AWS Translate.
 - Ejecución: usa `SourceLanguageCode="auto"` y `TargetLanguageCode="es"` en lotes de 50 registros con guardado incremental en `Título Original traducido (Si corresponde - o sea corresponde si esta en otro idioma)` de `Plantilla-BD.csv` (omitiendo los que ya estuvieran en español). Resultado: **791 títulos traducidos**, 0 ya en español, 0 errores.
+
+---
+
+## 13. Enriquecimiento de cuartiles y países desde Scimago
+
+- Script: `scripts/09_enriquecer_scimago.py` (ejecutar con `python3 scripts/09_enriquecer_scimago.py` desde la raíz).
+- Fuente: `~/Descargas/scimagojr 2025.csv`, excluyendo actas de conferencias/congresos y cruzando por título normalizado (con decodificación HTML y variantes bilingües `/`).
+- Salidas: actualiza `País de la Revista (scimago)`, `URL Solo Revista` y `Q(Scimago)` en `Plantilla-BD.csv`, y exporta las revistas únicas sin coincidencia a `cribado/revistas_sin_scimago.csv`.
