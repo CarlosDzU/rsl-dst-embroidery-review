@@ -320,3 +320,12 @@ TS=(("DST file" OR "DST files" OR Tajima OR embroider* OR knit* OR "G-code" OR "
 - Validaciones automáticas por lote: existencia de archivo de salida, correspondencia exacta 1:1 de `N°` entre entrada y salida (sin faltantes, extras ni duplicados), valores permitidos en `Decisión` (`INCLUIR`, `EXCLUIR` o `DUDA`) y justificación no vacía (con aviso si excede 15 palabras). Si falla algún lote, aborta sin sobreescribir el consolidado.
 - Salida: `cribado/cribado_titulo.csv` (791 registros ordenados por `N°` con metadatos de entrada, `Lote`, `Decisión` y `Justificación`).
 - Resultado (27/27 lotes válidos): **65 `INCLUIR`** (8,2 %), **128 `DUDA`** (16,2 %) y **598 `EXCLUIR`** (75,6 %). Por `Pregunta (origen)` (los registros compartidos cuentan en cada pregunta): `PG` (6 / 67 / 104), `PD1` (12 / 26 / 285), `PD2` (3 / 19 / 244), `PD3` (9 / 22 / 139), `PD4` (16 / 41 / 218), `PD5` (35 / 34 / 60). Los 128 registros `DUDA` pasan a cribado por resumen.
+
+---
+
+## 11. Traducción automática de resúmenes con AWS Translate
+
+- Script: `scripts/07_traducir_resumenes_aws.py` (ejecutar con `uv run --with boto3 python3 scripts/07_traducir_resumenes_aws.py` desde la raíz).
+- Credenciales: leídas desde `.env` (`aws_access_key_id`, `aws_secret_access_key`, región por defecto `us-east-1`).
+- Terminología personalizada: registra/actualiza `rsl-bordado-es` en AWS Translate (`DST`, `archivo DST`, `Tajima`, `puntada satén`, `trayectoria de puntada`, `generación de puntadas`, `digitalización de bordados`, `bordado computarizado`, `bordado a máquina`, `rotura de hilo`, `código G`, `CAD/CAM`, `LLM`).
+- Ejecución: traduce en lotes de 50 registros con guardado incremental en la columna `Resumen Traducido (Si corresponde)` de `Plantilla-BD.csv` (780 resúmenes traducidos, 0 errores; los 11 restantes no tenían resumen en origen).
