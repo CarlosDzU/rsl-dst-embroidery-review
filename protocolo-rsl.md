@@ -348,9 +348,29 @@ TS=(("DST file" OR "DST files" OR Tajima OR embroider* OR knit* OR "G-code" OR "
 
 ---
 
+## 14. Extracción a texto completo por lotes (125 artículos)
+
+- Scripts: `scripts/12_preparar_lotes_extraccion.py` (empaqueta los 125 Markdown de `articulos_txt/` en 16 lotes de 8 artículos en `cribado/lotes_extraccion_entrada/`) y `scripts/13_consolidar_extraccion.py` (valida 1:1 los `N°` y contenido no vacío en `cribado/lotes_extraccion_salida/` y consolida en `Plantilla-BD.csv`).
+- Columnas extraídas: `Objetivos` (general y específicos), `Participantes (Población o sujetos de investigación)`, `Técnicas / Instrumentos`, `Conclusiones` y `P1`–`P5` (colocando `No aplica` cuando el estudio no aporta evidencia).
+- Resultado (16/16 lotes válidos, 125 artículos): `P1` = 49 con evidencia (76 `No aplica`), `P2` = 43 (82), `P3` = 65 (60), `P4` = 44 (81), `P5` = 53 (72).
+
+---
+
 ## 14. Renombrado de los PDF descargados
 
 - Script: `scripts/10_renombrar_pdfs.py` (desde la raíz). Sin argumentos hace una simulación; `--aplicar` renombra; `--revertir` restaura los nombres anteriores usando el índice.
 - Entrada: `articulos_pdf/NNN - Título.pdf`, donde `NNN` es el N° del artículo en `Plantilla-BD.csv`.
 - Salida: `articulos_pdf/XXX__titulo_en_snake_case.pdf`, con numeración correlativa según el orden de N° (al menos dos dígitos; con 125 archivos son tres: `001`…`125`). El título sale de `Título original` de `Plantilla-BD.csv`, sin acentos ni signos y recortado a 100 caracteres.
 - Trazabilidad: `articulos_pdf/indice_pdfs.csv` relaciona cada número nuevo con su N° de `Plantilla-BD.csv`, el nombre anterior y el título completo. Si el índice ya existe, el script no vuelve a renombrar.
+
+---
+
+## 15. Conversión de los PDF a Markdown
+
+- Script: `scripts/11_pdf_a_markdown.py`. Ejecutar desde la raíz con `uv run --with pymupdf4llm python3 scripts/11_pdf_a_markdown.py` (pymupdf4llm, modo `pymupdf_rag`, sin instalar nada en el sistema).
+- Entrada: `articulos_pdf/XXX__titulo.pdf`. Salida: `articulos_txt/XXX__titulo.md`, con el mismo nombre.
+- Solo texto: las imágenes se ignoran (ni base64 ni archivos). Encabezados, listas y tablas se conservan como Markdown.
+- Cada `.md` empieza con una cabecera de trazabilidad (archivo, número y N° de `Plantilla-BD.csv`, desde `articulos_pdf/indice_pdfs.csv`) y el título.
+- Se recorta la sección final de referencias (último encabezado *References*/*Bibliography*/*Referencias* en la segunda mitad del texto) y se deja la marca `*[Sección de referencias omitida]*`. Con `--con-referencias` se conserva.
+- No reconvierte los `.md` existentes salvo con `--forzar`. Los PDF con menos de 1500 caracteres de texto se marcan como posibles escaneados (no se hace OCR).
+- Reporte: `articulos_txt/conversion_reporte.csv` (estado, páginas, caracteres y si se recortaron referencias).
