@@ -51,6 +51,7 @@ Authors: Carlos Alonso Díaz Uceda (ORCID 0009-0005-2685-1852) and Walter Manuel
 School of Computer and Systems Engineering, Universidad Privada Antenor Orrego, Trujillo, Peru.
 
 DOI: https://doi.org/{DOI}
+Development repository (GitHub): https://github.com/CarlosDzU/rsl-dst-embroidery-review
 
 This package contains the data, audit trails and scripts behind the systematic literature review (PRISMA 2020)
 submitted to *Visual Computing for Industry, Biomedicine, and Art*. It documents the path from 1436 database records
@@ -69,7 +70,7 @@ to 791 unique records, 193 records sought in full text, 125 full texts assessed 
 | `figures/` | Figures 1-3 of the article (PDF and SVG). |
 | `references/` | BibTeX of the 111 included studies (all with DOI) and of the methodological references. |
 | `protocol/review_protocol_es.md` | Review protocol as executed (Spanish): questions, query strings and filters per database, and every processing step. |
-| `scripts/` | Python pipeline used in the review (01-25). Several steps need the raw database exports or full texts, which are not redistributed. |
+| `scripts/` | Python pipeline used in the review (01-26; step 19, which assembled the unpublished manuscript draft, is not included). Several steps need the raw database exports or full texts, which are not redistributed. |
 | `reproduce/reproduce_prisma_counts.py` | Self-contained check (Python 3 standard library only) that recomputes the PRISMA flow counts from this package. |
 
 ## Reproducing the PRISMA counts
@@ -106,7 +107,7 @@ unrecorded set of randomly chosen articles. See Section 3.4 of the article. Agen
 ## Not included
 
 Abstracts and raw database exports (Scopus, Web of Science, ScienceDirect, IEEE CSDL terms of use), full texts of the
-primary studies (copyright) and credentials.
+primary studies (copyright), the manuscript (under review) and credentials.
 
 ## Licence
 
@@ -190,6 +191,8 @@ def main():
         contenido[destino] = (ROOT / origen).read_bytes()
     for (carpeta, patron), destino in CARPETAS.items():
         for p in sorted((ROOT / carpeta).glob(patron)):
+            if p.name == "19_ensamblar_manuscrito.py":  # contiene el borrador inédito del manuscrito
+                continue
             contenido[f"{destino}/{p.name}"] = p.read_bytes()
     # Rutas locales del autor -> marcador genérico (solo dentro del zip)
     for k, v in contenido.items():
