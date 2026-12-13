@@ -10,7 +10,7 @@ Los resúmenes pertenecen a las editoriales: en disco, Plantilla-BD.csv los cons
      git config filter.sinresumenes.required true
 2. Función quitar_resumenes(bytes) -> bytes, usada como --blob-callback de git filter-repo al reescribir el historial.
 
-Solo modifica CSV cuya cabecera contiene alguna columna de RESUMEN; cualquier otro contenido pasa sin cambios.
+Solo modifica CSV con filas de datos cuya cabecera contiene alguna columna de RESUMEN; cualquier otro contenido pasa sin cambios.
 Conserva BOM y fin de línea (CRLF/LF).
 """
 import csv
@@ -31,7 +31,7 @@ def quitar_resumenes(datos: bytes) -> bytes:
     if not any(c in primera for c in RESUMEN):
         return datos
     filas = list(csv.reader(io.StringIO(cuerpo, newline="")))
-    if not filas or not (RESUMEN & set(filas[0])):
+    if len(filas) < 2 or not (RESUMEN & set(filas[0])):  # plantillas vacías: sin cambios
         return datos
     quedan = [i for i, c in enumerate(filas[0]) if c not in RESUMEN]
     fin = "\r\n" if "\r\n" in primera + "\n" and primera.endswith("\r") else "\n"
