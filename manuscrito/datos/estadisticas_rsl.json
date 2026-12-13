@@ -1,0 +1,344 @@
+{
+  "prisma": {
+    "identificados_total": 1436,
+    "identificados_por_bd": {
+      "Scopus": 283,
+      "Web of Science": 98,
+      "ScienceDirect": 290,
+      "IEEE CSDL": 765
+    },
+    "duplicados_eliminados": 645,
+    "registros_unicos_cribados": 791,
+    "excluidos_por_titulo": 598,
+    "candidatos_buscados_texto_completo": 193,
+    "candidatos_incluir_titulo": 65,
+    "candidatos_duda_titulo": 128,
+    "no_recuperados_sin_pdf": 68,
+    "evaluados_texto_completo": 125,
+    "excluidos_texto_completo_sin_evidencia": 14,
+    "incluidos_finales": 111
+  },
+  "anios": {
+    "2003": 1,
+    "2004": 1,
+    "2009": 2,
+    "2010": 2,
+    "2011": 1,
+    "2016": 1,
+    "2018": 1,
+    "2020": 3,
+    "2021": 5,
+    "2022": 5,
+    "2023": 6,
+    "2024": 17,
+    "2025": 22,
+    "2026": 43,
+    "2027": 1
+  },
+  "bases_datos_incluidos": {
+    "Scopus": 65,
+    "ScienceDirect": 33,
+    "IEEE CSDL": 11,
+    "Web of Science": 2
+  },
+  "cuartiles_scimago": {
+    "Q2": 16,
+    "Q3": 5,
+    "Q1": 56,
+    "Conference / Unranked": 32,
+    "Q4": 2
+  },
+  "tipos_investigacion": {
+    "Desarrollo tecnológico": 62,
+    "Estudio de caso": 5,
+    "Experimental": 31,
+    "Revisión de literatura": 8,
+    "Descriptiva / Exploratoria": 3,
+    "Mixta": 2
+  },
+  "acceso_abierto": {
+    "Si": 90,
+    "No": 21
+  },
+  "top_paises_autores": [
+    [
+      "China",
+      33
+    ],
+    [
+      "Estados Unidos",
+      23
+    ],
+    [
+      "Alemania",
+      11
+    ],
+    [
+      "Reino Unido",
+      7
+    ],
+    [
+      "Polonia",
+      6
+    ],
+    [
+      "Corea del Sur",
+      6
+    ],
+    [
+      "Serbia",
+      3
+    ],
+    [
+      "España",
+      3
+    ],
+    [
+      "Rumania",
+      3
+    ],
+    [
+      "Francia",
+      3
+    ],
+    [
+      "Rusia",
+      2
+    ],
+    [
+      "Croacia",
+      2
+    ],
+    [
+      "Italia",
+      2
+    ],
+    [
+      "Suiza",
+      2
+    ],
+    [
+      "Hong Kong",
+      2
+    ]
+  ],
+  "top_revistas": [
+    [
+      "Procedia CIRP",
+      7
+    ],
+    [
+      "Procedia Computer Science",
+      4
+    ],
+    [
+      "Conference on Human Factors in Computing Systems - Proceedings",
+      4
+    ],
+    [
+      "Journal of Silk",
+      3
+    ],
+    [
+      "Manufacturing Letters",
+      3
+    ],
+    [
+      "Journal of Engineered Fibers and Fabrics",
+      2
+    ],
+    [
+      "Fashion and Textiles",
+      2
+    ],
+    [
+      "Sustainability (Switzerland)",
+      2
+    ],
+    [
+      "Materials & Design",
+      2
+    ],
+    [
+      "iScience",
+      2
+    ],
+    [
+      "Advanced Engineering Informatics",
+      2
+    ],
+    [
+      "Machines",
+      2
+    ],
+    [
+      "Journal of Mechanical Design",
+      2
+    ],
+    [
+      "CAD Computer Aided Design",
+      2
+    ],
+    [
+      "International Journal of Advanced Manufacturing Technology",
+      2
+    ]
+  ],
+  "cobertura_rqs": {
+    "P1": 48,
+    "P2": 42,
+    "P3": 64,
+    "P4": 43,
+    "P5": 50
+  },
+  "coocurrencia_rqs": {
+    "P1": {
+      "P1": 48,
+      "P2": 32,
+      "P3": 43,
+      "P4": 27,
+      "P5": 2
+    },
+    "P2": {
+      "P1": 32,
+      "P2": 42,
+      "P3": 42,
+      "P4": 31,
+      "P5": 4
+    },
+    "P3": {
+      "P1": 43,
+      "P2": 42,
+      "P3": 64,
+      "P4": 40,
+      "P5": 8
+    },
+    "P4": {
+      "P1": 27,
+      "P2": 31,
+      "P3": 40,
+      "P4": 43,
+      "P5": 7
+    },
+    "P5": {
+      "P1": 2,
+      "P2": 4,
+      "P3": 8,
+      "P4": 7,
+      "P5": 50
+    }
+  },
+  "claves_incluidos": [
+    "Hillaire2024",
+    "Miśkiewicz2026",
+    "Wang2026",
+    "Ye2023250",
+    "Son2021",
+    "Wang2026276",
+    "Glogar2025",
+    "Fial2018",
+    "WANG2026115777",
+    "GLOGER2023117420",
+    "TAN2023106403",
+    "DEMENEZES2026100786",
+    "LI2025899",
+    "CAY2024110223",
+    "LIU2024",
+    "LATIEF20241442",
+    "ZHAO2026116214",
+    "STAVRAKIS2024e26069",
+    "HUSSAIN2025116607",
+    "BULATHSINGHALA2025111510",
+    "WEI202569",
+    "BUTT2026102122",
+    "SIMIC2023100607",
+    "BENOTHMAN2024106632",
+    "WU2024113017",
+    "ZADA2026174536",
+    "CHEN2024100355",
+    "9512953",
+    "ieee_PG_012",
+    "5319369",
+    "ieee_PG_015",
+    "7439365",
+    "ieee_PG_025",
+    "ieee_PG_028",
+    "5968046",
+    "Wu2022",
+    "Dutta2020",
+    "Kanakaraj2024404",
+    "LU2026100076",
+    "LUO20261763",
+    "KIM2027114139",
+    "XIE2024111539",
+    "LIU2026200495",
+    "ieee_PD1_A_011",
+    "Aigner2021",
+    "Jiang2026",
+    "Weinstein2026",
+    "Jiang2024",
+    "Jo2021",
+    "Zhang20221",
+    "Wang202447",
+    "Zinatullin2025",
+    "Park20211",
+    "Seehorn2025",
+    "Skrzetuska2023151",
+    "Goveia_Da_Rocha2020341",
+    "Lee2020429_2",
+    "Simić2022",
+    "Sun202512",
+    "Chang2025",
+    "Wang2023",
+    "Alshabouna202256",
+    "Lin2024",
+    "WOS:001135651300006",
+    "Rosati2024",
+    "Fraile-Narváez2025",
+    "Bin_Bashar2026698",
+    "Wu2026",
+    "Zhang2026_2",
+    "Wu2026575",
+    "Ji2026",
+    "Minets2026",
+    "Hoang2026680",
+    "Xu20261062",
+    "Šket2025224",
+    "Campean2026",
+    "Niu2026",
+    "Yin2026",
+    "Yu2025",
+    "Guo2026",
+    "Sun2025",
+    "Fan2026",
+    "Popescu20266139",
+    "Bhadale20261744",
+    "Daareyni2025",
+    "WOS:001570324000030",
+    "Hoang2026",
+    "Rosnitschek2026",
+    "Yin2026_2",
+    "Jones2025",
+    "Pilch2025461",
+    "Wdowik202527",
+    "Xie2026",
+    "Li2025",
+    "Fan2025",
+    "Doris2026",
+    "Baumeister2026",
+    "Mohamed2026153",
+    "Wu2024270",
+    "Rishmany2026",
+    "ENGERT20261",
+    "DENG2024221",
+    "ESLAMINIA20251415",
+    "ZHANG2026445",
+    "MUKHERJEE2026427",
+    "ALTUN2026344",
+    "GHOSH2025741",
+    "PUSCH202643",
+    "CHAE2026619",
+    "11359956",
+    "9293398"
+  ]
+}

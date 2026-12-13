@@ -366,7 +366,25 @@ TS=(("DST file" OR "DST files" OR Tajima OR embroider* OR knit* OR "G-code" OR "
 ## 16. Exportación de BibTeX global de artículos incluidos
 
 - Script: `scripts/16_generar_bib_incluidos.py` (ejecutar con `python3 scripts/16_generar_bib_incluidos.py` desde la raíz).
-- Salida: `bibtex/todos_los_articulos.bib` con las **114 entradas BibTeX** correspondientes a los registros con `Incluido para el análisis SI/NO) = Si` en `Plantilla-BD.csv` (0 faltantes).
+- Salida: `bibtex/todos_los_articulos.bib` con las **111 entradas BibTeX** (114 antes de excluir los 3 sin DOI con el script 22) correspondientes a los registros con `Incluido para el análisis SI/NO) = Si` en `Plantilla-BD.csv` (0 faltantes).
+
+---
+
+## 17. Manuscrito en LaTeX, figuras vectoriales y paquete editorial
+
+- Revista objetivo: *Visual Computing for Industry, Biomedicine, and Art* (Springer Open, revisión *single-anonymous*; normas en `guide-authors.md` y plantilla oficial `sn-jnl.cls` v3.1 en `manuscrito/`).
+- Scripts reproducibles:
+  - `scripts/17_preparar_datos_manuscrito.py`: verifica emparejamiento 1:1 de los incluidos (111 tras el script 22) con `manuscrito/references.bib`, genera `manuscrito/datos/estadisticas_rsl.json` y los paquetes de síntesis `rq1.md`–`rq5.md` e `indicadores_corpus.md`.
+  - `scripts/18_generar_figuras.py`: genera las 3 figuras vectoriales en blanco y negro (`.svg` y `.pdf`, 170 mm) en `manuscrito/figuras/` (`fig1_prisma`, `fig2_temporal_cuartiles`, `fig3_coocurrencia_paises`).
+  - `scripts/19_ensamblar_manuscrito.py`: ensambla el manuscrito único `manuscrito/manuscript.tex` (sin `\input{...}`, `referee` + `lineno`, *Sentence case*, tablas sin color/sombreado, 15 indicadores empíricos consolidados y *Declarations*).
+    Tras el ensamblado, `manuscript.tex` se edita directamente; el script ya no lo sobrescribe salvo con `--forzar`.
+  - `scripts/20_normalizar_referencias.py` (ejecutar después del 17; idempotente; también pasa las claves a ASCII, mueve `journal` → `booktitle` en actas y sustituye los títulos chinos entre corchetes por "(in Chinese)", reproduciendo las ediciones manuales previas): deja en `manuscrito/references.bib` solo campos bibliográficos (elimina `note` con "Cited by" y avisos de acceso abierto de Scopus, afiliaciones, palabras clave, ISSN), normaliza `doi` sin prefijo `https://doi.org/`, elimina `url` cuando hay DOI, pone la URL oficial (CEUR-WS, OpenReview) a las 3 entradas sin DOI, corrige editores en formato Scopus y el título en mayúsculas de `Wdowik202527`, añade ubicación a las editoriales de actas (evita `???`) y protege con llaves siglas y nombres propios de los títulos.
+    Verificación de DOI (2026-12-13): los 111 DOI resuelven en doi.org y coinciden con el título (Crossref; los 3 de *Journal of Silk* están registrados en ISTIC/Wanfang). Sin DOI tras buscar en Crossref, DataCite, OpenAlex y DBLP: `Zasornova202493` (CEUR-WS no asigna DOI), `Govindarajan2026` y `Ataei2026` (TMLR publica en OpenReview sin DOI; solo existe el DOI del preprint de arXiv: 10.48550/arXiv.2507.09792 y 10.48550/arXiv.2604.24479).
+  - `scripts/21_generar_archivos_adicionales.py` (`uv run --with openpyxl python3 scripts/21_generar_archivos_adicionales.py`): genera en `manuscrito/archivos_adicionales/` los Additional files 1–4 (checklist PRISMA 2020, estrategias de búsqueda, registro de cribado y selección de los 791 registros, extracción de los 125 textos completos), cada uno con hoja README y diccionario de datos, y comprueba que los conteos coinciden con el embudo PRISMA. No incluye resúmenes (derechos de autor de las editoriales). Los textos libres se publican en español, tal como se registraron.
+  - `scripts/22_excluir_referencias_sin_doi.py` (decisión de los autores, 2026-12-13): marca `Incluido por Resumen` = `No` e `Incluido para el análisis` = `No` en `Plantilla-BD.csv` para los 3 incluidos sin DOI (N° 574 `Zasornova202493`, 692 `Govindarajan2026`, 697 `Ataei2026`). Es un criterio añadido después de la evaluación a texto completo y se declara como enmienda en el manuscrito (sección 3.3) y en la checklist PRISMA (ítem 24c). Resultado: **111 incluidos** (14 excluidos a texto completo: 11 sin evidencia + 3 sin DOI). Orden de regeneración: 22 → 16 → 17 → 20 → 18 → 23 → 21.
+  - `scripts/23_traducir_archivos_adicionales_aws.py` (`uv run --with boto3 ...`): traduce al inglés con AWS Translate (es → en, terminología `rsl-bordado-en` y una corrección posterior fija de "tejido" → *fabric*/*weaving*) los textos libres de los Additional files 3 y 4. Usa una caché reanudable en `manuscrito/datos/traducciones_en.json` (1811 textos, ~296 000 caracteres) y no modifica `Plantilla-BD.csv`. El script 21 usa la caché si existe.
+  - `scripts/18_generar_figuras.py` calcula el desglose de los 68 no recuperados desde `cribado/estado_descarga_pdfs.csv` (32 sin acceso, 28 sin DOI 2000–2009, 5 bloqueados, 3 con DOI/sitio caído); antes estaba escrito a mano como 31/28/9.
+- Compilación y auditoría: `manuscrito/manuscript.pdf` compilado localmente con TinyTeX (`pdflatex` + `bibtex`, `EXIT CODE 0`, 0 errores, 0 `Overfull \hbox`, **111/111 estudios primarios citados** (tras el script 22) + 3 metodológicos) y carta al editor en `manuscrito/cover_letter.txt`.
 
 ---
 

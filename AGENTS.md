@@ -28,8 +28,10 @@ Se trabaja con la skill `rsl-tesis` (`.agents/skills/rsl-tesis/`). Su `SKILL.md`
 | Volcado a plantilla | Hecho | `Plantilla-BD.csv` |
 | Deduplicación | Hecho | `Plantilla-BD.csv` = **791 registros únicos** (645 duplicados eliminados; auditoría en `cribado/duplicados_auditoria.csv`) |
 | Cribado por título | Hecho | `cribado/cribado_titulo.csv` (27 lotes validados): **65 INCLUIR**, **128 DUDA**, **598 EXCLUIR** |
-| **Cribado por resumen (casos DUDA)** | **Siguiente paso** | ver sección 5 |
-| Texto completo, metadatos, BibTeX final, `RSL.xlsx` | Pendiente | — |
+| Texto completo (sin etapa separada de resumen: los 193 INCLUIR + DUDA se buscaron a texto completo) | Hecho | 125 recuperados, 68 no recuperados (`cribado/estado_descarga_pdfs.csv`); 11 excluidos sin evidencia + 3 sin DOI (script 22) → **111 incluidos** |
+| Extracción, metadatos, BibTeX final | Hecho | `Plantilla-BD.csv`, `bibtex/todos_los_articulos.bib`, `manuscrito/references.bib` (normalizado; los 111 con DOI verificado) |
+| Manuscrito Springer Nature (VCIBA) | Hecho, con decisiones pendientes | `manuscrito/manuscript.tex` (fuente principal, se edita a mano) + `manuscrito/archivos_adicionales/` (Additional files 1–4) |
+| **Decisiones pendientes** | **Siguiente paso** | ver sección 5 |
 
 ## 3. Estructura de archivos
 
@@ -45,6 +47,7 @@ bibtex/{PX}.bib             Consolidados por pregunta, sin deduplicar
 articulos_pdf/              PDFs XXX__titulo.pdf + indice_pdfs.csv (número ↔ N° de Plantilla-BD)
 articulos_txt/              Markdown de cada PDF (XXX__titulo.md, sin imágenes ni referencias) + conversion_reporte.csv
 cribado/                    Auditorías, lotes_entrada/, lotes_salida/ y cribado_titulo.csv
+manuscrito/                 manuscript.tex (fuente principal), references.bib, figuras/, archivos_adicionales/, cover_letter.txt
 templates/                  Plantillas vacías (no modificar)
 scripts/                    Pipeline numerado (ver sección 4)
 ```
@@ -68,14 +71,21 @@ scripts/                    Pipeline numerado (ver sección 4)
 | `scripts/13_consolidar_extraccion.py` | Valida 1:1 los 16 lotes de `cribado/lotes_extraccion_salida/` y consolida `Objetivos`, `Participantes`, `Técnicas`, `Conclusiones` y `P1`–`P5` en `Plantilla-BD.csv` |
 | `scripts/14_enriquecer_oa_y_enlaces_pdf.py` | Completa `Acceso Abierto (Si - No)` y `Enlace Original (pdf)` en `Plantilla-BD.csv` vía OpenAlex |
 | `scripts/15_consolidar_metadatos_y_analisis.py` | Consolida `País`, `Tipo de investigación`, `Análisis del resumen` e `Incluido por Resumen` desde `cribado/lotes_metadatos_salida/` |
-| `scripts/16_generar_bib_incluidos.py` | Genera `bibtex/todos_los_articulos.bib` con los 114 artículos incluidos (`Incluido para el análisis = Si`) |
+| `scripts/16_generar_bib_incluidos.py` | Genera `bibtex/todos_los_articulos.bib` con los 111 artículos incluidos (114 antes del script 22) (`Incluido para el análisis = Si`) |
+| `scripts/17_preparar_datos_manuscrito.py` | Genera `manuscrito/references.bib`, `estadisticas_rsl.json` y paquetes compactos `rq1.md`–`rq5.md` e `indicadores_corpus.md` |
+| `scripts/18_generar_figuras.py` | Genera las 3 figuras vectoriales en blanco y negro (`.svg` y `.pdf`) en `manuscrito/figuras/` |
+| `scripts/19_ensamblar_manuscrito.py` | Ensambló el borrador de `manuscrito/manuscript.tex`; ya no lo sobrescribe salvo con `--forzar` (el `.tex` se edita a mano) |
+| `scripts/20_normalizar_referencias.py` | Limpia `manuscrito/references.bib` tras el 17: quita "Cited by" y campos de Scopus, normaliza DOI, URL oficial para las 3 entradas sin DOI, protege siglas en títulos, ubicaciones de editoriales |
+| `scripts/22_excluir_referencias_sin_doi.py` | Excluye los 3 incluidos sin DOI en `Plantilla-BD.csv` (después: 16 → 17 → 20 → 18 → 23 → 21) |
+| `scripts/23_traducir_archivos_adicionales_aws.py` | Traduce al inglés (AWS Translate) los textos libres de los Additional files 3 y 4 a una caché `manuscrito/datos/traducciones_en.json`; `uv run --with boto3` |
+| `scripts/21_generar_archivos_adicionales.py` | Genera Additional files 1–4 (`.xlsx`) en `manuscrito/archivos_adicionales/` y comprueba que cuadran con el embudo PRISMA; ejecutar con `uv run --with openpyxl` |
 
-## 5. Siguiente paso: cribado por resumen (casos DUDA)
+## 5. Siguiente paso: decisiones pendientes del manuscrito
 
-- Entrada: los **128 registros marcados como `DUDA`** en `cribado/cribado_titulo.csv`, cruzados por `N°` con `Plantilla-BD.csv` para incorporar la columna `Resumen` (junto con `N°`, `Título original`, `Revista`, `Año de la publicación`, `Pregunta (origen)` y la justificación previa del cribado por título).
-- Empaquetado: crear `scripts/07_preparar_lotes_resumen.py` que genere lotes de ~25–30 registros en `cribado/lotes_resumen_entrada/` (5 lotes).
-- Decisión definitiva por registro: **`INCLUIR`** o **`EXCLUIR`** (sin dejar `DUDA`), con una justificación breve basada en la lectura del resumen. Si un registro no trae resumen en `Plantilla-BD.csv`, indicarlo explícitamente en la justificación para decidir su revisión manual o verificación externa.
-- Consolidación: crear `scripts/08_consolidar_cribado_resumen.py` que valide 1:1 los `N°` de los lotes resueltos, consolide el resultado final de cribado (título + resumen: 65 incluidos directos + incluidos desde `DUDA`) y, previa validación con el usuario, prepare la actualización de `Plantilla-BD.csv`.
+- **PRISMA 2020:** decidir cómo cubrir los ítems marcados `NOT REPORTED` en `Additional_file_1_PRISMA_2020_checklist.xlsx` (11/18 riesgo de sesgo, 14/21 sesgo de publicación, 15/22 certeza de la evidencia, 24a/24b registro y protocolo). Al cambiarlos, actualizar la lista `PRISMA` del script 21 y regenerar.
+- **Transparencia de IA:** hecho (Gemini 4 Hydrogen/Neon en Antigravity; Claude Opus 5.5, esfuerzo medio). No existe registro de una muestra verificada a mano: el autor revisó varios artículos al azar (número y cuáles no registrados) y las correcciones también se hicieron con IA; así se declara en las secciones 3.4 y 7.7 y en la declaración de IA.
+- **Zenodo:** al reservar el DOI, sustituir la frase comentada de *Availability of data and materials* y añadir la entrada `[dataset]` en `foundations.bib`.
+- **Referencias sin DOI:** resuelto; excluidas con el script 22 (111 incluidos).
 
 ### Criterios de cribado (aplicables a título y resumen)
 
@@ -97,7 +107,7 @@ scripts/                    Pipeline numerado (ver sección 4)
 ## 6. Reglas de trabajo
 
 1. **No leer completos los archivos grandes** (`Plantilla-BD.csv`, `cribado/*.csv`, `bibtex/*.bib`). Para inspeccionar esquemas, conteos o subconjuntos, usar scripts Python cortos.
-2. **Los scripts nuevos van en `scripts/`**, con un prefijo numérico de dos dígitos según su orden de ejecución (el siguiente libre es `17_`) y rutas relativas a la raíz (`Path(__file__).resolve().parent.parent`).
+2. **Los scripts nuevos van en `scripts/`**, con un prefijo numérico de dos dígitos según su orden de ejecución (el siguiente libre es `24_`) y rutas relativas a la raíz (`Path(__file__).resolve().parent.parent`).
 3. **Cada script nuevo se registra en `protocolo-rsl.md`** (nueva sección numerada). Este `AGENTS.md` se actualiza para reflejar el estado actual.
 4. **No sobrescribir trabajo manual:** no ejecutar `02_bib_a_plantilla_bd.py --forzar` una vez que haya ediciones en `Plantilla-BD.csv`.
 5. **Lotes de subagentes:** ~30 títulos por lote. Cada lote de salida debe conservar 1:1 los `N°` del lote de entrada, y esto se valida con un script antes de consolidar.
