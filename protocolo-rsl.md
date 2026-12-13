@@ -356,6 +356,20 @@ TS=(("DST file" OR "DST files" OR Tajima OR embroider* OR knit* OR "G-code" OR "
 
 ---
 
+## 15. Enriquecimiento de Acceso Abierto, enlaces PDF, país, tipo y análisis del resumen
+
+- Scripts: `scripts/14_enriquecer_oa_y_enlaces_pdf.py` (consulta OpenAlex para `Acceso Abierto (Si - No)` y `Enlace Original (pdf)`) y `scripts/15_consolidar_metadatos_y_analisis.py` (valida 1:1 los 16 lotes de `cribado/lotes_metadatos_salida/` y consolida `País donde se desarrollo la investigación`, `Tipo de investigación`, `Análisis del resumen` e `Incluido por Resumen (Si - No)` en `Plantilla-BD.csv`).
+- Resultado sobre los **114 incluidos** (`Incluido para el análisis = Si`): `Acceso Abierto` 114/114, `País` 114/114, `Tipo de investigación` 114/114 (`Desarrollo tecnológico` 65, `Experimental` 31, `Revisión de literatura` 8, `Estudio de caso` 5, `Descriptiva / Exploratoria` 3, `Mixta` 2), `Análisis del resumen` 114/114, `Incluido por Resumen` 114/114 (`Si`), `Enlace Original (pdf)` 88/114.
+
+---
+
+## 16. Exportación de BibTeX global de artículos incluidos
+
+- Script: `scripts/16_generar_bib_incluidos.py` (ejecutar con `python3 scripts/16_generar_bib_incluidos.py` desde la raíz).
+- Salida: `bibtex/todos_los_articulos.bib` con las **114 entradas BibTeX** correspondientes a los registros con `Incluido para el análisis SI/NO) = Si` en `Plantilla-BD.csv` (0 faltantes).
+
+---
+
 ## 14. Renombrado de los PDF descargados
 
 - Script: `scripts/10_renombrar_pdfs.py` (desde la raíz). Sin argumentos hace una simulación; `--aplicar` renombra; `--revertir` restaura los nombres anteriores usando el índice.
